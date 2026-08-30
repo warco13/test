@@ -39,7 +39,7 @@ function matchesStatus(status: OpportunityUserStatus, view: StatusView): boolean
 
 export function DiscoverView({ opportunities }: { opportunities: OpportunityWithRelations[] }) {
   const [filters, setFilters] = useState<OpportunityFilters>(DEFAULT_FILTERS);
-  const [sortKey, setSortKey] = useState<SortKey>("highestConviction");
+  const [sortKey, setSortKey] = useState<SortKey>("personalFit");
   const [statusView, setStatusView] = useState<StatusView>("active");
   const statuses = useOpportunityStatuses();
 
@@ -61,6 +61,7 @@ export function DiscoverView({ opportunities }: { opportunities: OpportunityWith
       if (o.scoreTotal < filters.minOpportunityScore) return false;
       if (o.confidenceTotal < filters.minConfidence) return false;
       if (o.likelyPricingMax < filters.minAcv) return false;
+      if (o.personalFit.score < filters.minPersonalFit) return false;
       if (filters.mvpDifficulties.length && !filters.mvpDifficulties.includes(o.mvpDifficulty)) return false;
       if (filters.solutionGaps.length && !filters.solutionGaps.includes(o.solutionGap)) return false;
       return true;
@@ -71,6 +72,8 @@ export function DiscoverView({ opportunities }: { opportunities: OpportunityWith
     const list = [...filtered];
     list.sort((a, b) => {
       switch (sortKey) {
+        case "personalFit":
+          return b.personalFit.score - a.personalFit.score;
         case "opportunityScore":
           return b.scoreTotal - a.scoreTotal;
         case "confidence":
@@ -82,6 +85,10 @@ export function DiscoverView({ opportunities }: { opportunities: OpportunityWith
             (b.estimatedCurrentCostMin + b.estimatedCurrentCostMax) / 2 -
             (a.estimatedCurrentCostMin + a.estimatedCurrentCostMax) / 2
           );
+        case "revenueCeiling":
+          return b.revenueCeiling - a.revenueCeiling;
+        case "speedToRevenue":
+          return b.speedToRevenue - a.speedToRevenue;
         case "highestConviction":
         default:
           return b.highestConviction - a.highestConviction;

@@ -4,7 +4,12 @@ import { evidenceById } from "@/lib/data/mock/evidence";
 import { sourceById } from "@/lib/data/mock/sources";
 import { competitorsByOpportunity } from "@/lib/data/mock/competitors";
 import { marketEstimateByOpportunity } from "@/lib/data/mock/market-estimates";
-import { computeConfidenceScore, computeHighestConviction, computeOpportunityScore } from "@/lib/scoring";
+import {
+  computeConfidenceScore,
+  computeHighestConviction,
+  computeOpportunityScore,
+  computeSpeedToRevenue,
+} from "@/lib/scoring";
 import type { Opportunity, OpportunityWithRelations } from "@/lib/types";
 
 function hydrate(opportunity: Opportunity): OpportunityWithRelations {
@@ -18,16 +23,20 @@ function hydrate(opportunity: Opportunity): OpportunityWithRelations {
 
   const scoreTotal = computeOpportunityScore(opportunity.score);
   const confidenceTotal = computeConfidenceScore(opportunity.confidence);
+  const marketEstimate = marketEstimateByOpportunity[opportunity.id] ?? null;
+  const midAcv = (opportunity.likelyPricingMin + opportunity.likelyPricingMax) / 2;
 
   return {
     ...opportunity,
     evidence: oppEvidence,
     sourcesById,
     competitors: competitorsByOpportunity[opportunity.id] ?? [],
-    marketEstimate: marketEstimateByOpportunity[opportunity.id] ?? null,
+    marketEstimate,
     scoreTotal,
     confidenceTotal,
     highestConviction: computeHighestConviction(scoreTotal, confidenceTotal),
+    revenueCeiling: marketEstimate ? marketEstimate.addressableBusinessCount * midAcv : 0,
+    speedToRevenue: computeSpeedToRevenue(opportunity.score),
   };
 }
 

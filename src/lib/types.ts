@@ -19,7 +19,8 @@ export type Industry =
   | "Professional Services"
   | "Veterinary"
   | "Laboratories & Testing"
-  | "Wholesale & Distribution";
+  | "Wholesale & Distribution"
+  | "Life Sciences & Biotech";
 
 export type CustomerSize = "Micro (1-9)" | "Small (10-49)" | "Medium (50-249)" | "Large SME (250+)";
 
@@ -115,6 +116,17 @@ export interface MarketEstimate {
   samNotes: string;
 }
 
+/**
+ * How well this opportunity matches a specific operator's network, domain
+ * credibility and unfair advantage — deliberately separate from Opportunity
+ * Score (which is market-general) so "good for anyone" and "good for you"
+ * never get silently collapsed into one number.
+ */
+export interface PersonalFit {
+  score: number; // 0-100
+  reason: string;
+}
+
 export interface Opportunity {
   id: string;
   countryCode: CountryCode;
@@ -140,6 +152,9 @@ export interface Opportunity {
   productWedge: string;
   ukMarketEstimate: string;
   biggestRisks: string[];
+  /** Specifically how LLM/agent orchestration changes what's buildable now vs. 2-3 years ago. */
+  aiWhyNow: string;
+  personalFit: PersonalFit;
 
   // Tab content
   thesis: string[];
@@ -168,6 +183,10 @@ export interface OpportunityWithRelations extends Opportunity {
   scoreTotal: number;
   confidenceTotal: number;
   highestConviction: number;
+  /** Illustrative TAM: addressable UK business count x mid-point ACV. The revenue ceiling if this fully wins its market. */
+  revenueCeiling: number;
+  /** 0-100: how quickly a first paying customer is realistically reachable (willingness to pay + buildability + distribution ease). */
+  speedToRevenue: number;
 }
 
 export interface SavedOpportunityState {
@@ -177,11 +196,14 @@ export interface SavedOpportunityState {
 }
 
 export type SortKey =
+  | "personalFit"
   | "opportunityScore"
   | "confidence"
   | "highestConviction"
   | "evidenceCount"
-  | "economicPain";
+  | "economicPain"
+  | "revenueCeiling"
+  | "speedToRevenue";
 
 export interface OpportunityFilters {
   industries: Industry[];
@@ -189,6 +211,7 @@ export interface OpportunityFilters {
   minOpportunityScore: number;
   minConfidence: number;
   minAcv: number;
+  minPersonalFit: number;
   mvpDifficulties: MvpDifficulty[];
   solutionGaps: SolutionGapType[];
 }

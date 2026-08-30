@@ -27,14 +27,29 @@ from static mock data in `src/lib/data/mock/`.
 
 ## What's here
 
-- **`/discover`** — the main dashboard: ~15 realistic (fictional) UK B2B SME
-  problems as opportunity cards, with filtering and sorting.
+- **`/discover`** — the main dashboard: 15 realistic (fictional) UK B2B SME
+  problems as opportunity cards, with filtering and sorting. 10 are
+  general UK SME problems (construction, wholesale, accounting, logistics,
+  property, laboratories, manufacturing, professional services); 5 are
+  life-sciences/biotech operations problems, since this build is tuned for
+  an operator with a biotech ecosystem/BD background.
 - **`/opportunities/[id]`** — a detail page per opportunity: a structured
-  header (problem, buyer, cost, pricing, risks, ...) plus six tabs — Thesis,
-  Evidence, Customer, Competition, Economics, MVP.
+  header (problem, buyer, cost, pricing, risks, AI why-now, personal fit, ...)
+  plus six tabs — Thesis, Evidence, Customer, Competition, Economics, MVP.
 - **Evidence tab** — every opportunity is traceable to individual mock
   observations (source type, title, date, excerpt, role, severity, quality),
   making the "evidence-first" premise concrete rather than asserted.
+- **Personal Fit** — a score + reason, separate from Opportunity Score,
+  for how well an opportunity matches a specific operator's network and
+  credibility rather than the market in general. Sortable and filterable;
+  it's the default sort on Discover.
+- **Why AI, why now** — a field per opportunity explaining specifically how
+  LLM/agent orchestration changes what's buildable by a small team today
+  vs. 2-3 years ago, rather than asserting "AI" generically.
+- **Revenue Ceiling vs. Speed to Revenue** — two explicit, separately
+  sortable dimensions (illustrative TAM vs. willingness-to-pay + ease of
+  build/distribution) so "biggest eventual market" and "fastest realistic
+  first customer" can be compared instead of collapsed into one score.
 - **VIEW / INVESTIGATE / SAVE / DISMISS** — INVESTIGATE and SAVE/DISMISS
   persist to `localStorage` in the shape of the future `saved_opportunities`
   table (see `src/lib/store/opportunity-status.ts`); INVESTIGATE deep-links

@@ -284,88 +284,6 @@ export const evidence: RawEvidence[] = [
     quality: "anecdotal",
   },
 
-  // --- opp-06: Recruitment — copying candidate data between ATS/job boards/payroll ---
-  {
-    id: "ev-06-1",
-    sourceId: "src-forum-recruiters",
-    countryCode: "GB",
-    title: "Re-keying candidate data three times a placement",
-    excerpt:
-      "Candidate comes in via the job board, gets copied into our ATS, then re-keyed again into the payroll/timesheet system for temps. Every re-key is a chance for an error on someone's pay.",
-    url: "https://recruitmentops.example/forum/t/re-keying-candidate-data",
-    publishedAt: "2026-04-11",
-    authorRole: "Operations Manager, temp recruitment agency",
-    severity: "medium",
-    quality: "corroborated",
-  },
-  {
-    id: "ev-06-2",
-    sourceId: "src-trade-recruitment",
-    countryCode: "GB",
-    title: "Payroll errors in temp recruitment traced to manual data re-entry",
-    excerpt:
-      "Agencies without ATS-to-payroll integration report a materially higher rate of pay query calls, most stemming from transcription errors during manual re-entry of hours and rates.",
-    url: "https://recruiterinsight.example/payroll-errors-manual-reentry",
-    publishedAt: "2026-02-18",
-    authorRole: "Editorial",
-    severity: "medium",
-    quality: "quantified",
-  },
-  {
-    id: "ev-06-3",
-    sourceId: "src-reddit-recruiting",
-    countryCode: "GB",
-    title: "Small agency owners — how are you handling ATS-payroll integration?",
-    excerpt:
-      "We're a 12-desk agency, our ATS and payroll system don't talk to each other, so our resourcer manually exports and re-imports candidate and timesheet data every week. Feels like 2005.",
-    url: "https://reddit.com/r/recruitmentuk/comments/ats-payroll-integration",
-    publishedAt: "2026-05-27",
-    authorRole: "Agency Owner, generalist recruitment",
-    severity: "medium",
-    quality: "anecdotal",
-  },
-
-  // --- opp-07: Manufacturing — holiday/absence tracking via spreadsheets ---
-  {
-    id: "ev-07-1",
-    sourceId: "src-reddit-hr",
-    countryCode: "GB",
-    title: "Still on a shared Excel holiday tracker for 90 staff — send help",
-    excerpt:
-      "Shift patterns plus holiday plus sickness all on one spreadsheet, updated by whoever remembers to. We've had double-bookings on the shop floor twice this year because of it.",
-    url: "https://reddit.com/r/humanresourcesuk/comments/excel-holiday-tracker-90-staff",
-    publishedAt: "2026-03-05",
-    authorRole: "HR/Office Manager, manufacturing SME",
-    severity: "low",
-    quality: "anecdotal",
-  },
-  {
-    id: "ev-07-2",
-    sourceId: "src-forum-siteops",
-    countryCode: "GB",
-    title: "Shift cover gaps from manual absence tracking",
-    excerpt:
-      "We found out a production line was two people short on a Monday because absence requests were emailed to three different supervisors and never consolidated.",
-    url: "https://siteops.example/forum/t/shift-cover-gaps-manual-absence",
-    publishedAt: "2026-04-28",
-    authorRole: "Production Supervisor, manufacturing SME",
-    severity: "medium",
-    quality: "corroborated",
-  },
-  {
-    id: "ev-07-3",
-    sourceId: "src-survey-industry",
-    countryCode: "GB",
-    title: "Manufacturing SME HR Practices Benchmark",
-    excerpt:
-      "44% of manufacturers with 50-250 staff still manage holiday and absence tracking primarily through spreadsheets, citing cost and shop-floor integration as barriers to dedicated software.",
-    url: "https://industrybenchmark.example/report/manufacturing-hr-practices",
-    publishedAt: "2025-12-11",
-    authorRole: "N/A — survey report",
-    severity: "low",
-    quality: "quantified",
-  },
-
   // --- opp-08: Laboratories — chain-of-custody tracking for samples ---
   {
     id: "ev-08-1",
@@ -405,47 +323,6 @@ export const evidence: RawEvidence[] = [
     authorRole: "N/A — job listing",
     severity: "medium",
     quality: "corroborated",
-  },
-
-  // --- opp-09: Veterinary — repeat prescription/vaccination reminders ---
-  {
-    id: "ev-09-1",
-    sourceId: "src-forum-vetmanagers",
-    countryCode: "GB",
-    title: "Recall reminders keep slipping through the cracks",
-    excerpt:
-      "Our PMS technically has a recall function but it's clunky and nobody uses it properly, so we run vaccination and repeat-prescription reminders off a spreadsheet that one nurse maintains in her spare time.",
-    url: "https://vetpracticemanagers.example/forum/t/recall-reminders-slipping",
-    publishedAt: "2026-04-15",
-    authorRole: "Practice Manager, independent veterinary practice",
-    severity: "medium",
-    quality: "corroborated",
-  },
-  {
-    id: "ev-09-2",
-    sourceId: "src-trade-vet",
-    countryCode: "GB",
-    title: "Missed recalls linked to measurable revenue leakage in independent practices",
-    excerpt:
-      "Practices without reliable automated recall systems report client lapse rates roughly 15-20% higher than those with active reminder workflows, translating directly into lost repeat-visit revenue.",
-    url: "https://vetbusinessjournal.example/missed-recalls-revenue-leakage",
-    publishedAt: "2026-02-22",
-    authorRole: "Editorial",
-    severity: "medium",
-    quality: "quantified",
-  },
-  {
-    id: "ev-09-3",
-    sourceId: "src-reddit-vet",
-    countryCode: "GB",
-    title: "How do smaller practices handle vaccination reminders?",
-    excerpt:
-      "We're a 3-vet practice, still doing reminder postcards and the occasional phone call round. Half the time we only notice a client's lapsed when they turn up a year late.",
-    url: "https://reddit.com/r/veterinaryuk/comments/vaccination-reminders-small-practice",
-    publishedAt: "2026-05-24",
-    authorRole: "Veterinary Nurse, independent practice",
-    severity: "low",
-    quality: "anecdotal",
   },
 
   // --- opp-10: Manufacturing — stock reconciliation shop floor vs ERP ---
@@ -571,62 +448,6 @@ export const evidence: RawEvidence[] = [
     quality: "anecdotal",
   },
 
-  // --- opp-13: Wholesale — manual price list distribution/updates ---
-  {
-    id: "ev-13-1",
-    sourceId: "src-forum-wholesale",
-    countryCode: "GB",
-    title: "Sending updated price lists to 200 trade accounts is a nightmare",
-    excerpt:
-      "Every time costs change we manually update a PDF and email it to our whole trade customer list, then field a week of calls from customers who ordered off the old price.",
-    url: "https://tradedistributors.example/forum/t/sending-price-lists-trade-accounts",
-    publishedAt: "2026-04-22",
-    authorRole: "Sales Operations Manager, wholesale distributor",
-    severity: "low",
-    quality: "corroborated",
-  },
-  {
-    id: "ev-13-2",
-    sourceId: "src-reddit-smallbiz",
-    countryCode: "GB",
-    title: "Trade customers ordering off outdated price sheets",
-    excerpt:
-      "We must have twelve versions of our price list floating around customer inboxes at any time. It's a small thing but it causes a steady trickle of pricing disputes.",
-    url: "https://reddit.com/r/uksmallbusiness/comments/outdated-price-sheets",
-    publishedAt: "2026-06-05",
-    authorRole: "Owner, wholesale supplier",
-    severity: "low",
-    quality: "anecdotal",
-  },
-
-  // --- opp-14: Recruitment — manual reference checking ---
-  {
-    id: "ev-14-1",
-    sourceId: "src-forum-recruiters",
-    countryCode: "GB",
-    title: "Reference checks are the slowest part of our placement process",
-    excerpt:
-      "We still do references by phone and email, chasing referees who don't reply for days. It regularly delays start dates and clients get impatient waiting on compliance sign-off.",
-    url: "https://recruitmentops.example/forum/t/reference-checks-slowest-part",
-    publishedAt: "2026-03-27",
-    authorRole: "Compliance Officer, recruitment agency",
-    severity: "medium",
-    quality: "corroborated",
-  },
-  {
-    id: "ev-14-2",
-    sourceId: "src-trade-recruitment",
-    countryCode: "GB",
-    title: "Reference-checking delays named a top cause of candidate drop-off",
-    excerpt:
-      "Agencies report that placements stalled in reference checking for more than a week see significantly higher candidate withdrawal rates as candidates accept other offers.",
-    url: "https://recruiterinsight.example/reference-checking-candidate-drop-off",
-    publishedAt: "2026-02-14",
-    authorRole: "Editorial",
-    severity: "medium",
-    quality: "quantified",
-  },
-
   // --- opp-15: Property — compliance certificate tracking across portfolio ---
   {
     id: "ev-15-1",
@@ -679,6 +500,224 @@ export const evidence: RawEvidence[] = [
     authorRole: "N/A — survey report",
     severity: "high",
     quality: "quantified",
+  },
+
+  // --- opp-16: Life Sciences — shared lab equipment booking & calibration tracking ---
+  {
+    id: "ev-16-1",
+    sourceId: "src-forum-biotechops",
+    countryCode: "GB",
+    title: "Double-booked the flow cytometer again this week",
+    excerpt:
+      "We have 14 resident companies sharing five major instruments. The sign-up is a Google Sheet and it fails constantly — someone always ends up standing in the lab with a booked slot that's already taken.",
+    url: "https://bioincubatorops.example/forum/t/double-booked-flow-cytometer",
+    publishedAt: "2026-05-15",
+    authorRole: "Site Operations Manager, shared lab facility",
+    severity: "medium",
+    quality: "corroborated",
+  },
+  {
+    id: "ev-16-2",
+    sourceId: "src-trade-biotech",
+    countryCode: "GB",
+    title: "Shared-lab operators cite equipment scheduling as top resident complaint",
+    excerpt:
+      "A survey of UK bioincubator operators found equipment booking conflicts and unclear calibration status were the most common source of resident-company complaints, ahead of rent or lease terms.",
+    url: "https://bioindustrybulletin.example/shared-lab-scheduling-complaints",
+    publishedAt: "2026-03-02",
+    authorRole: "Editorial",
+    severity: "medium",
+    quality: "quantified",
+  },
+  {
+    id: "ev-16-3",
+    sourceId: "src-jobad-board",
+    countryCode: "GB",
+    title: "Facility Coordinator — shared laboratory equipment",
+    excerpt:
+      "Manage the booking calendar for shared scientific equipment across resident companies, track calibration and maintenance schedules, and liaise with instrument vendors on service visits.",
+    url: "https://regionaljobboard.example/jobs/facility-coordinator-shared-lab-6810",
+    publishedAt: "2026-06-20",
+    authorRole: "N/A — job listing",
+    severity: "low",
+    quality: "corroborated",
+  },
+  {
+    id: "ev-16-4",
+    sourceId: "src-forum-biofounders",
+    countryCode: "GB",
+    title: "Lost two days of a fundraising-critical experiment to a missed calibration",
+    excerpt:
+      "The HPLC was out of calibration and nobody had flagged it — we didn't find out until the data looked wrong. Cost us a week we didn't have before an investor update.",
+    url: "https://biofoundersnetwork.example/forum/t/lost-days-missed-calibration",
+    publishedAt: "2026-04-29",
+    authorRole: "Founding Scientist, early-stage biotech",
+    severity: "high",
+    quality: "anecdotal",
+  },
+
+  // --- opp-17: Life Sciences — R&D tax credit / grant evidence-gathering ---
+  {
+    id: "ev-17-1",
+    sourceId: "src-forum-biofounders",
+    countryCode: "GB",
+    title: "R&D tax credit claim season is eating my entire month",
+    excerpt:
+      "I'm reconstructing a year of qualifying R&D activity from Slack messages and lab notebooks because none of my scientists log anything in a claims-ready format. HMRC wants much more detail than they used to.",
+    url: "https://biofoundersnetwork.example/forum/t/rd-tax-credit-claim-season",
+    publishedAt: "2026-05-08",
+    authorRole: "Founder/CEO, seed-stage biotech",
+    severity: "high",
+    quality: "corroborated",
+  },
+  {
+    id: "ev-17-2",
+    sourceId: "src-trade-biotech",
+    countryCode: "GB",
+    title: "HMRC scrutiny of R&D tax claims tightens further for small biotechs",
+    excerpt:
+      "Advisers report a significant rise in enquiries into R&D tax relief claims from early-stage life science companies, with weak contemporaneous evidence the most common cause of reduced or rejected claims.",
+    url: "https://bioindustrybulletin.example/hmrc-rd-tax-scrutiny-biotech",
+    publishedAt: "2026-02-11",
+    authorRole: "Editorial",
+    severity: "high",
+    quality: "quantified",
+  },
+  {
+    id: "ev-17-3",
+    sourceId: "src-survey-bioindustry",
+    countryCode: "GB",
+    title: "UK Bioscience Sector Survey — founder time allocation",
+    excerpt:
+      "Founders of pre-Series-B bioscience companies report spending an average of 3.5 weeks of founder time annually on R&D tax credit and grant reporting evidence-gathering.",
+    url: "https://ukbioscience.example/survey/founder-time-allocation",
+    publishedAt: "2026-01-14",
+    authorRole: "N/A — survey report",
+    severity: "medium",
+    quality: "quantified",
+  },
+
+  // --- opp-18: Life Sciences — CRO vendor spend & deliverable tracking ---
+  {
+    id: "ev-18-1",
+    sourceId: "src-forum-biofounders",
+    countryCode: "GB",
+    title: "Found out we were £80k over CRO budget at month-end, again",
+    excerpt:
+      "We're running six CRO workstreams in parallel post-Series A. Nobody has a live view of committed spend versus budget until finance reconciles invoices weeks later — by then it's too late to course-correct.",
+    url: "https://biofoundersnetwork.example/forum/t/cro-budget-overrun-month-end",
+    publishedAt: "2026-04-19",
+    authorRole: "COO, Series A biotech",
+    severity: "critical",
+    quality: "corroborated",
+  },
+  {
+    id: "ev-18-2",
+    sourceId: "src-trade-biotech",
+    countryCode: "GB",
+    title: "Outsourced R&D spend rising faster than in-house headcount at scaling biotechs",
+    excerpt:
+      "As biotechs favour CRO outsourcing over building large in-house teams, operations leads report increasing difficulty maintaining a consolidated view of spend and deliverables across multiple concurrent CRO relationships.",
+    url: "https://bioindustrybulletin.example/outsourced-rd-spend-cro-tracking",
+    publishedAt: "2026-01-27",
+    authorRole: "Editorial",
+    severity: "medium",
+    quality: "corroborated",
+  },
+  {
+    id: "ev-18-3",
+    sourceId: "src-reddit-biotech",
+    countryCode: "GB",
+    title: "How do you track multiple CRO engagements without a finance team?",
+    excerpt:
+      "Five-person company, three CROs running concurrently. I'm tracking POs and deliverable dates in a spreadsheet that's already out of date the day I update it.",
+    url: "https://reddit.com/r/ukbiotech/comments/tracking-multiple-cro-engagements",
+    publishedAt: "2026-06-03",
+    authorRole: "Head of Operations, early-stage biotech",
+    severity: "high",
+    quality: "anecdotal",
+  },
+
+  // --- opp-19: Life Sciences — investor & board reporting data-wrangling ---
+  {
+    id: "ev-19-1",
+    sourceId: "src-forum-biofounders",
+    countryCode: "GB",
+    title: "Board deck took me two full days again this quarter",
+    excerpt:
+      "Pulling runway numbers from Xero, milestone updates from three scientists over Slack, and hiring status from a spreadsheet, then formatting it all into something a board can actually read. Every single quarter.",
+    url: "https://biofoundersnetwork.example/forum/t/board-deck-two-full-days",
+    publishedAt: "2026-05-21",
+    authorRole: "Founder/CEO, seed-stage biotech",
+    severity: "medium",
+    quality: "corroborated",
+  },
+  {
+    id: "ev-19-2",
+    sourceId: "src-survey-bioindustry",
+    countryCode: "GB",
+    title: "UK Bioscience Sector Survey — investor communication practices",
+    excerpt:
+      "68% of first-time biotech founders report investor and board reporting as one of their three most time-consuming non-scientific tasks, with most assembling updates manually from disparate sources.",
+    url: "https://ukbioscience.example/survey/investor-communication-practices",
+    publishedAt: "2026-01-14",
+    authorRole: "N/A — survey report",
+    severity: "medium",
+    quality: "quantified",
+  },
+  {
+    id: "ev-19-3",
+    sourceId: "src-reddit-biotech",
+    countryCode: "GB",
+    title: "Any founders using a tool for investor updates?",
+    excerpt:
+      "I write mine from scratch every month in Google Docs, copying numbers from three different places. Would pay for something that drafted a first pass I could just edit.",
+    url: "https://reddit.com/r/ukbiotech/comments/tool-for-investor-updates",
+    publishedAt: "2026-06-11",
+    authorRole: "Founder, pre-seed biotech",
+    severity: "low",
+    quality: "anecdotal",
+  },
+
+  // --- opp-20: Life Sciences — scientist hiring, visa & lab-access onboarding admin ---
+  {
+    id: "ev-20-1",
+    sourceId: "src-forum-biofounders",
+    countryCode: "GB",
+    title: "Nearly missed a sponsor-duty reporting deadline for a visa hire",
+    excerpt:
+      "We have no HR person — I track right-to-work checks and sponsor licence reporting duties in a spreadsheet alongside everything else. Almost missed a Home Office reporting deadline last month.",
+    url: "https://biofoundersnetwork.example/forum/t/sponsor-duty-reporting-deadline",
+    publishedAt: "2026-04-02",
+    authorRole: "Founder, micro biotech company",
+    severity: "high",
+    quality: "corroborated",
+  },
+  {
+    id: "ev-20-2",
+    sourceId: "src-jobad-board",
+    countryCode: "GB",
+    title: "Office Manager — scientific hiring & lab onboarding",
+    excerpt:
+      "Coordinate right-to-work checks, visa sponsorship paperwork and COSHH/biosafety onboarding for new scientific hires, maintaining compliance records for Home Office and safety audits.",
+    url: "https://regionaljobboard.example/jobs/office-manager-scientific-hiring-7220",
+    publishedAt: "2026-05-30",
+    authorRole: "N/A — job listing",
+    severity: "medium",
+    quality: "corroborated",
+  },
+  {
+    id: "ev-20-3",
+    sourceId: "src-forum-biotechops",
+    countryCode: "GB",
+    title: "New hire waiting on lab access for two weeks over paperwork",
+    excerpt:
+      "Great candidate, ready to start, but COSHH and biosafety onboarding paperwork wasn't complete so we couldn't let them into the lab. Two weeks of a scientist's salary paid for admin backlog.",
+    url: "https://bioincubatorops.example/forum/t/new-hire-waiting-lab-access",
+    publishedAt: "2026-03-17",
+    authorRole: "Site Operations Manager, shared lab facility",
+    severity: "medium",
+    quality: "anecdotal",
   },
 ];
 

@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { ScoreMeter } from "@/components/opportunity/score-meter";
 import { OpportunityActions } from "@/components/opportunity/opportunity-actions";
-import { formatGBPRange, formatNumber } from "@/lib/utils";
+import { formatGBP, formatGBPRange, formatNumber } from "@/lib/utils";
 import type { MvpDifficulty, OpportunityWithRelations } from "@/lib/types";
 
 const mvpDifficultyVariant: Record<MvpDifficulty, "positive" | "warning" | "danger"> = {
@@ -37,7 +37,8 @@ export function OpportunityCard({ opportunity }: { opportunity: OpportunityWithR
           </Badge>
         </div>
 
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-3 gap-3">
+          <ScoreMeter label="Fit for you" value={opportunity.personalFit.score} />
           <ScoreMeter label="Opportunity" value={opportunity.scoreTotal} />
           <ScoreMeter label="Confidence" value={opportunity.confidenceTotal} />
         </div>
@@ -64,6 +65,14 @@ export function OpportunityCard({ opportunity }: { opportunity: OpportunityWithR
             <dd className="text-foreground">
               {formatGBPRange(opportunity.likelyPricingMin, opportunity.likelyPricingMax)}
             </dd>
+          </div>
+          <div className="flex items-center justify-between gap-2">
+            <dt className="text-muted-foreground">Revenue ceiling</dt>
+            <dd className="text-foreground">{formatGBP(opportunity.revenueCeiling, true)} TAM</dd>
+          </div>
+          <div className="flex items-center justify-between gap-2">
+            <dt className="text-muted-foreground">Speed to revenue</dt>
+            <dd className="text-foreground">{opportunity.speedToRevenue}/100</dd>
           </div>
         </dl>
 

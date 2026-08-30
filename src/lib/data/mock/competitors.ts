@@ -22,21 +22,9 @@ export const competitors: Competitor[] = [
   { id: "comp-05-1", opportunityId: "opp-05", name: "Enterprise block management platform", type: "incumbent_software", strengths: "Full-featured, handles large portfolios well.", weaknesses: "Priced and configured for portfolios 5-10x the size of a small agency; still requires manual rent recs in practice.", pricingNotes: "£300-800/month minimum, annual contract." },
   { id: "comp-05-2", opportunityId: "opp-05", name: "Spreadsheet rent roll + bank statements", type: "manual_process", strengths: "Free, fully under the agent's control.", weaknesses: "Manual matching, no automated arrears escalation, error-prone at scale.", pricingNotes: "£0 direct cost." },
 
-  // opp-06
-  { id: "comp-06-1", opportunityId: "opp-06", name: "ATS-to-payroll connector (generic)", type: "point_solution", strengths: "Where implemented, removes re-keying entirely.", weaknesses: "Requires both systems to support the same integration standard; many SME agencies run mismatched, older systems.", pricingNotes: "Implementation cost often exceeds ongoing subscription." },
-  { id: "comp-06-2", opportunityId: "opp-06", name: "Manual export/import between systems", type: "manual_process", strengths: "Works with any combination of tools.", weaknesses: "Weekly re-keying effort, transcription errors flow into pay.", pricingNotes: "£0 direct cost, ongoing labour + error cost." },
-
-  // opp-07
-  { id: "comp-07-1", opportunityId: "opp-07", name: "General HR platform (absence module)", type: "incumbent_software", strengths: "Well established category, many options.", weaknesses: "Shop-floor shift patterns often poorly supported out of the box; requires configuration SMEs don't have time for.", pricingNotes: "£3-6/employee/month, often abandoned mid-rollout." },
-  { id: "comp-07-2", opportunityId: "opp-07", name: "Shared Excel tracker", type: "manual_process", strengths: "Free, everyone already knows how to use it.", weaknesses: "No single source of truth across supervisors; version conflicts.", pricingNotes: "£0 direct cost." },
-
   // opp-08
   { id: "comp-08-1", opportunityId: "opp-08", name: "Enterprise LIMS", type: "incumbent_software", strengths: "Comprehensive, audit-grade traceability.", weaknesses: "Priced and architected for large reference labs; multi-month implementation, out of reach for independent labs.", pricingNotes: "£20,000-100,000+ implementation, priced per lab not per sample." },
   { id: "comp-08-2", opportunityId: "opp-08", name: "Paper log + spreadsheet backup", type: "manual_process", strengths: "No cost, familiar to staff.", weaknesses: "Fails audit traceability checks; error-prone cross-referencing.", pricingNotes: "£0 direct cost, audit-finding risk." },
-
-  // opp-09
-  { id: "comp-09-1", opportunityId: "opp-09", name: "Practice management system (recall module)", type: "incumbent_software", strengths: "Already holds patient/client records.", weaknesses: "Recall feature widely reported as clunky and under-configured; low staff adoption.", pricingNotes: "Included in existing PMS cost, but effectively unused." },
-  { id: "comp-09-2", opportunityId: "opp-09", name: "Reminder postcards / spreadsheet + phone", type: "manual_process", strengths: "Simple, no software dependency.", weaknesses: "Labour-intensive, easy to fall behind, no analytics on lapse rates.", pricingNotes: "Postage + nurse time." },
 
   // opp-10
   { id: "comp-10-1", opportunityId: "opp-10", name: "Legacy manufacturing ERP", type: "incumbent_software", strengths: "System of record for stock, orders, production.", weaknesses: "Update lag from paper travelers means shop-floor reality and ERP figures diverge within days.", pricingNotes: "Sunk cost — reconciliation gap not addressed." },
@@ -50,17 +38,29 @@ export const competitors: Competitor[] = [
   { id: "comp-12-1", opportunityId: "opp-12", name: "Enterprise contract management platform", type: "incumbent_software", strengths: "Rigorous variation and cost control workflows.", weaknesses: "Priced per seat, assumes a dedicated QS department — out of reach for contractors under ~£10m turnover.", pricingNotes: "£150-300/seat/month." },
   { id: "comp-12-2", opportunityId: "opp-12", name: "Shared spreadsheet + site notes", type: "manual_process", strengths: "No cost, works with existing habits.", weaknesses: "Site and QS records diverge; verbal agreements go unlogged, driving disputes.", pricingNotes: "£0 direct cost, high dispute/write-off risk." },
 
-  // opp-13
-  { id: "comp-13-1", opportunityId: "opp-13", name: "Customer-facing trade portal (generic)", type: "point_solution", strengths: "Always-current pricing when adopted.", weaknesses: "Requires customer behaviour change; many trade customers still order by phone/email off PDFs.", pricingNotes: "Setup cost plus ongoing hosting, uneven ROI for smaller wholesalers." },
-  { id: "comp-13-2", opportunityId: "opp-13", name: "PDF price list + email blast", type: "manual_process", strengths: "Simple, universally receivable.", weaknesses: "Version control problems; customers order off stale copies.", pricingNotes: "£0 direct cost, ongoing dispute-handling labour." },
-
-  // opp-14
-  { id: "comp-14-1", opportunityId: "opp-14", name: "Digital reference-check tool (generic)", type: "point_solution", strengths: "Automates referee contact and chasing.", weaknesses: "Adoption low among smaller agencies unaware of the category or put off by per-check pricing.", pricingNotes: "~£3-6 per reference check." },
-  { id: "comp-14-2", opportunityId: "opp-14", name: "Phone/email reference requests", type: "manual_process", strengths: "No new tool to learn.", weaknesses: "Slow, inconsistent chasing, delays start dates.", pricingNotes: "£0 direct cost, high compliance-staff time." },
-
   // opp-15
   { id: "comp-15-1", opportunityId: "opp-15", name: "Enterprise facilities/compliance platform", type: "incumbent_software", strengths: "Comprehensive certificate and asset tracking.", weaknesses: "Priced and scoped for large portfolios (1,000+ units); poor fit and support for small agents.", pricingNotes: "£500-1,500/month minimum." },
   { id: "comp-15-2", opportunityId: "opp-15", name: "Spreadsheet tracker + calendar reminders", type: "manual_process", strengths: "Free, simple to start.", weaknesses: "No automated renewal chasing of contractors, easy for a certificate to lapse unnoticed.", pricingNotes: "£0 direct cost, high compliance risk." },
+
+  // opp-16
+  { id: "comp-16-1", opportunityId: "opp-16", name: "Generic meeting-room booking software", type: "point_solution", strengths: "Cheap, familiar, quick to set up.", weaknesses: "Not instrument-aware — no concept of calibration status, usage logging or cost recharge per resident company.", pricingNotes: "~£2-5/room/month, wrong shape for lab equipment." },
+  { id: "comp-16-2", opportunityId: "opp-16", name: "Shared Google Sheet + WhatsApp group", type: "manual_process", strengths: "Free, zero setup.", weaknesses: "No conflict prevention, no calibration tracking, breaks down past a handful of resident companies.", pricingNotes: "£0 direct cost, high site-ops labour and downtime risk." },
+
+  // opp-17
+  { id: "comp-17-1", opportunityId: "opp-17", name: "R&D tax credit consultancy (service-based)", type: "point_solution", strengths: "Expert knowledge of current HMRC rules; handles submission.", weaknesses: "Still requires the founder to manually reconstruct evidence for the consultant to write up — doesn't solve the underlying capture problem.", pricingNotes: "Contingency fee (~15-25% of claim value) or fixed fee £3,000-8,000/claim." },
+  { id: "comp-17-2", opportunityId: "opp-17", name: "Founder memory + lab notebooks + Slack search", type: "manual_process", strengths: "No cost, no new tool.", weaknesses: "Weeks of founder time per claim cycle, weak contemporaneous evidence, rising rejection/reduction risk under tightened HMRC scrutiny.", pricingNotes: "£0 direct cost, very high founder-time cost." },
+
+  // opp-18
+  { id: "comp-18-1", opportunityId: "opp-18", name: "Generic procurement/spend-management software", type: "point_solution", strengths: "Handles POs and invoices in general.", weaknesses: "Not aware of CRO-specific concepts like experimental deliverables and milestone-linked payments; built for goods procurement, not R&D services.", pricingNotes: "~£50-150/user/month, poor fit for a 5-person COO function." },
+  { id: "comp-18-2", opportunityId: "opp-18", name: "Spreadsheet + email tracking", type: "manual_process", strengths: "Flexible, no cost.", weaknesses: "Always stale by the time it's reconciled; no proactive deliverable-at-risk flagging.", pricingNotes: "£0 direct cost, high budget-overrun risk." },
+
+  // opp-19
+  { id: "comp-19-1", opportunityId: "opp-19", name: "Generic board-deck/reporting template tools", type: "point_solution", strengths: "Nice formatting, easy to use.", weaknesses: "Not R&D-milestone-aware and still requires the founder to manually pull and write every number and update by hand.", pricingNotes: "~£20-50/month, saves formatting time only, not assembly time." },
+  { id: "comp-19-2", opportunityId: "opp-19", name: "Founder manually assembling from source systems", type: "manual_process", strengths: "Full control over tone and content.", weaknesses: "Two or more days of founder time every reporting cycle, always the last thing done before a deadline.", pricingNotes: "£0 direct cost, very high founder-time cost at the worst possible moment (pre-fundraise)." },
+
+  // opp-20
+  { id: "comp-20-1", opportunityId: "opp-20", name: "General HR/onboarding platform", type: "incumbent_software", strengths: "Handles standard office-based onboarding well.", weaknesses: "No concept of sponsor-licence reporting duties or lab-specific safety onboarding (COSHH, biosafety); built for office hiring, not scientific hiring.", pricingNotes: "£4-8/employee/month, wrong shape for the compliance-heavy parts." },
+  { id: "comp-20-2", opportunityId: "opp-20", name: "Spreadsheet + founder memory", type: "manual_process", strengths: "No cost, no new tool to learn.", weaknesses: "Real risk of missed sponsor-duty deadlines and delayed lab access for new hires; no dedicated HR function to catch errors.", pricingNotes: "£0 direct cost, high compliance and onboarding-delay risk." },
 ];
 
 export const competitorsByOpportunity: Record<string, Competitor[]> = competitors.reduce(

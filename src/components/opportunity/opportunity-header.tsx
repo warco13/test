@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { ScoreMeter } from "@/components/opportunity/score-meter";
 import { FieldBlock } from "@/components/opportunity/field-block";
 import { OpportunityActions } from "@/components/opportunity/opportunity-actions";
-import { formatGBPRange } from "@/lib/utils";
+import { formatGBP, formatGBPRange } from "@/lib/utils";
 import type { OpportunityWithRelations } from "@/lib/types";
 
 export function OpportunityHeader({ opportunity: o }: { opportunity: OpportunityWithRelations }) {
@@ -34,13 +34,19 @@ export function OpportunityHeader({ opportunity: o }: { opportunity: Opportunity
             <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">{o.shortWhy}</p>
           </div>
 
-          <div className="flex shrink-0 flex-col gap-3 sm:w-64">
+          <div className="flex shrink-0 flex-col gap-3 sm:w-72">
             <div className="grid grid-cols-2 gap-3 rounded-md border border-border bg-card p-3">
+              <ScoreMeter label="Fit for you" value={o.personalFit.score} size="lg" />
               <ScoreMeter label="Opportunity" value={o.scoreTotal} size="lg" />
               <ScoreMeter label="Confidence" value={o.confidenceTotal} size="lg" />
+              <ScoreMeter label="Speed to revenue" value={o.speedToRevenue} size="lg" />
               <div className="col-span-2 flex items-center justify-between border-t border-border pt-2 text-[11px]">
                 <span className="text-muted-foreground">Highest conviction</span>
                 <Badge variant="accent">{o.highestConviction} / 100</Badge>
+              </div>
+              <div className="col-span-2 flex items-center justify-between text-[11px]">
+                <span className="text-muted-foreground">Revenue ceiling</span>
+                <span className="font-mono-tab text-foreground">{formatGBP(o.revenueCeiling, true)} TAM</span>
               </div>
               <div className="col-span-2 flex items-center justify-between text-[11px]">
                 <span className="text-muted-foreground">Evidence</span>
@@ -76,6 +82,8 @@ export function OpportunityHeader({ opportunity: o }: { opportunity: Opportunity
               ))}
             </ul>
           </FieldBlock>
+          <FieldBlock label={`Why AI, why now`}>{o.aiWhyNow}</FieldBlock>
+          <FieldBlock label={`Personal fit — ${o.personalFit.score}/100`}>{o.personalFit.reason}</FieldBlock>
         </dl>
       </div>
     </div>

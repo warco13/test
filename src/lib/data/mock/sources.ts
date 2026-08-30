@@ -44,6 +44,12 @@ export const sources: Source[] = [
 
   { id: "src-survey-fsb", type: "survey_report", name: "Small Business Confidence Survey", url: "https://smallbusinesssurvey.example/report", credibilityScore: 88 },
   { id: "src-survey-industry", type: "survey_report", name: "Industry Benchmark Report", url: "https://industrybenchmark.example/report", credibilityScore: 87 },
+
+  { id: "src-reddit-biotech", type: "reddit", name: "r/UKBiotech", url: "https://reddit.com/r/ukbiotech", credibilityScore: 58 },
+  { id: "src-forum-biotechops", type: "industry_forum", name: "Bioincubator Operators Forum", url: "https://bioincubatorops.example/forum", credibilityScore: 72 },
+  { id: "src-forum-biofounders", type: "industry_forum", name: "BioFounders Network Forum", url: "https://biofoundersnetwork.example/forum", credibilityScore: 70 },
+  { id: "src-trade-biotech", type: "trade_publication", name: "BioIndustry Bulletin", url: "https://bioindustrybulletin.example", credibilityScore: 85 },
+  { id: "src-survey-bioindustry", type: "survey_report", name: "UK Bioscience Sector Survey", url: "https://ukbioscience.example/survey", credibilityScore: 88 },
 ];
 
 export const sourceById = Object.fromEntries(sources.map((s) => [s.id, s]));

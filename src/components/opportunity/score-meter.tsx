@@ -25,8 +25,8 @@ export function ScoreMeter({
   const tone = scoreTone(value);
   return (
     <div className="flex flex-col gap-1">
-      <div className={cn("flex gap-2", size === "lg" ? "flex-col" : "items-baseline justify-between")}>
-        <span className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
+      <div className="flex flex-col gap-0.5">
+        <span className="truncate text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
           {label}
         </span>
         <span

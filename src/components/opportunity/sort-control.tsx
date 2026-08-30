@@ -6,11 +6,14 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import type { SortKey } from "@/lib/types";
 
 const SORT_LABELS: Record<SortKey, string> = {
+  personalFit: "Personal fit",
   highestConviction: "Highest conviction",
   opportunityScore: "Opportunity score",
   confidence: "Confidence",
   evidenceCount: "Evidence count",
   economicPain: "Economic pain",
+  revenueCeiling: "Revenue ceiling",
+  speedToRevenue: "Speed to revenue",
 };
 
 export function SortControl({
@@ -22,7 +25,7 @@ export function SortControl({
 }) {
   return (
     <Select value={value} onValueChange={(v) => onChange(v as SortKey)}>
-      <SelectTrigger className="w-[190px]">
+      <SelectTrigger className="w-[200px]">
         <span className="flex items-center gap-1.5 text-muted-foreground">
           <ArrowUpDown className="size-3.5" />
         </span>

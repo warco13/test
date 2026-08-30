@@ -74,6 +74,21 @@ export function computeHighestConviction(scoreTotal: number, confidenceTotal: nu
   return Math.round((scoreTotal * confidenceTotal) / 100);
 }
 
+/**
+ * How quickly a first paying customer is realistically reachable: high
+ * willingness to pay, an easy build, and accessible distribution all pull
+ * this up, independent of how large the eventual market is. Deliberately
+ * separate from Opportunity Score so "big ceiling" and "fast start" can be
+ * compared rather than collapsed into one number.
+ */
+export function computeSpeedToRevenue(breakdown: OpportunityScoreBreakdown): number {
+  const willingness = (breakdown.willingnessToPay / SCORE_WEIGHTS.willingnessToPay) * 40;
+  const buildability = (breakdown.buildability / SCORE_WEIGHTS.buildability) * 35;
+  const distribution =
+    (breakdown.distributionAccessibility / SCORE_WEIGHTS.distributionAccessibility) * 25;
+  return Math.round(willingness + buildability + distribution);
+}
+
 export function scoreTone(value: number): "positive" | "warning" | "danger" {
   if (value >= 70) return "positive";
   if (value >= 45) return "warning";

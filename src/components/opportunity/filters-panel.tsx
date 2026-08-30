@@ -24,6 +24,7 @@ export const DEFAULT_FILTERS: OpportunityFilters = {
   minOpportunityScore: 0,
   minConfidence: 0,
   minAcv: 0,
+  minPersonalFit: 0,
   mvpDifficulties: [],
   solutionGaps: [],
 };
@@ -87,6 +88,15 @@ export function FiltersPanel({
       </FilterGroup>
 
       <Separator />
+
+      <FilterGroup title={`Personal fit ≥ ${filters.minPersonalFit}`}>
+        <Slider
+          value={[filters.minPersonalFit]}
+          max={100}
+          step={5}
+          onValueChange={([v]) => onChange({ ...filters, minPersonalFit: v })}
+        />
+      </FilterGroup>
 
       <FilterGroup title={`Opportunity score ≥ ${filters.minOpportunityScore}`}>
         <Slider
