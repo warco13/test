@@ -20,7 +20,8 @@ export type Industry =
   | "Veterinary"
   | "Laboratories & Testing"
   | "Wholesale & Distribution"
-  | "Life Sciences & Biotech";
+  | "Life Sciences & Biotech"
+  | "Local & Community Services";
 
 export type CustomerSize = "Micro (1-9)" | "Small (10-49)" | "Medium (50-249)" | "Large SME (250+)";
 
@@ -127,6 +128,19 @@ export interface PersonalFit {
   reason: string;
 }
 
+/**
+ * Could an AI agent plausibly build, launch, market and sell this with
+ * minimal human involvement — as opposed to needing trust-based,
+ * relationship-driven enterprise sales? Deliberately separate from
+ * Personal Fit: "can you sell it" and "can an agent sell it with no human
+ * in the loop" favor different kinds of opportunities (low-touch/self-serve
+ * vs. compliance-critical/high-ACV/relationship-sold).
+ */
+export interface AutonomyPotential {
+  score: number; // 0-100
+  reason: string;
+}
+
 export interface Opportunity {
   id: string;
   countryCode: CountryCode;
@@ -155,6 +169,7 @@ export interface Opportunity {
   /** Specifically how LLM/agent orchestration changes what's buildable now vs. 2-3 years ago. */
   aiWhyNow: string;
   personalFit: PersonalFit;
+  autonomyPotential: AutonomyPotential;
 
   // Tab content
   thesis: string[];
@@ -203,7 +218,8 @@ export type SortKey =
   | "evidenceCount"
   | "economicPain"
   | "revenueCeiling"
-  | "speedToRevenue";
+  | "speedToRevenue"
+  | "autonomyPotential";
 
 export interface OpportunityFilters {
   industries: Industry[];
@@ -212,6 +228,7 @@ export interface OpportunityFilters {
   minConfidence: number;
   minAcv: number;
   minPersonalFit: number;
+  minAutonomyPotential: number;
   mvpDifficulties: MvpDifficulty[];
   solutionGaps: SolutionGapType[];
 }

@@ -7,6 +7,7 @@ import type { SortKey } from "@/lib/types";
 
 const SORT_LABELS: Record<SortKey, string> = {
   personalFit: "Personal fit",
+  autonomyPotential: "Agent launch potential",
   highestConviction: "Highest conviction",
   opportunityScore: "Opportunity score",
   confidence: "Confidence",

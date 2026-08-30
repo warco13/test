@@ -25,6 +25,7 @@ export const DEFAULT_FILTERS: OpportunityFilters = {
   minConfidence: 0,
   minAcv: 0,
   minPersonalFit: 0,
+  minAutonomyPotential: 0,
   mvpDifficulties: [],
   solutionGaps: [],
 };
@@ -95,6 +96,15 @@ export function FiltersPanel({
           max={100}
           step={5}
           onValueChange={([v]) => onChange({ ...filters, minPersonalFit: v })}
+        />
+      </FilterGroup>
+
+      <FilterGroup title={`Agent launch potential ≥ ${filters.minAutonomyPotential}`}>
+        <Slider
+          value={[filters.minAutonomyPotential]}
+          max={100}
+          step={5}
+          onValueChange={([v]) => onChange({ ...filters, minAutonomyPotential: v })}
         />
       </FilterGroup>
 

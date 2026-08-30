@@ -62,6 +62,7 @@ export function DiscoverView({ opportunities }: { opportunities: OpportunityWith
       if (o.confidenceTotal < filters.minConfidence) return false;
       if (o.likelyPricingMax < filters.minAcv) return false;
       if (o.personalFit.score < filters.minPersonalFit) return false;
+      if (o.autonomyPotential.score < filters.minAutonomyPotential) return false;
       if (filters.mvpDifficulties.length && !filters.mvpDifficulties.includes(o.mvpDifficulty)) return false;
       if (filters.solutionGaps.length && !filters.solutionGaps.includes(o.solutionGap)) return false;
       return true;
@@ -74,6 +75,8 @@ export function DiscoverView({ opportunities }: { opportunities: OpportunityWith
       switch (sortKey) {
         case "personalFit":
           return b.personalFit.score - a.personalFit.score;
+        case "autonomyPotential":
+          return b.autonomyPotential.score - a.autonomyPotential.score;
         case "opportunityScore":
           return b.scoreTotal - a.scoreTotal;
         case "confidence":

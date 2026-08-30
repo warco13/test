@@ -5,6 +5,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { ScoreMeter } from "@/components/opportunity/score-meter";
 import { OpportunityActions } from "@/components/opportunity/opportunity-actions";
 import { formatGBP, formatGBPRange, formatNumber } from "@/lib/utils";
+import { scoreTone } from "@/lib/scoring";
 import type { MvpDifficulty, OpportunityWithRelations } from "@/lib/types";
 
 const mvpDifficultyVariant: Record<MvpDifficulty, "positive" | "warning" | "danger"> = {
@@ -12,6 +13,12 @@ const mvpDifficultyVariant: Record<MvpDifficulty, "positive" | "warning" | "dang
   Medium: "warning",
   High: "danger",
 };
+
+const toneVariant = {
+  positive: "positive",
+  warning: "warning",
+  danger: "danger",
+} as const;
 
 export function OpportunityCard({ opportunity }: { opportunity: OpportunityWithRelations }) {
   const sourceCount = Object.keys(opportunity.sourcesById).length;
@@ -80,6 +87,12 @@ export function OpportunityCard({ opportunity }: { opportunity: OpportunityWithR
           <Badge variant="outline">{opportunity.solutionGap}</Badge>
           <Badge variant={mvpDifficultyVariant[opportunity.mvpDifficulty]}>
             {opportunity.mvpDifficulty} build
+          </Badge>
+          <Badge
+            variant={toneVariant[scoreTone(opportunity.autonomyPotential.score)]}
+            title="Could an agent plausibly build, launch, market and sell this with no human sales step?"
+          >
+            Agent GTM {opportunity.autonomyPotential.score}/100
           </Badge>
         </div>
 

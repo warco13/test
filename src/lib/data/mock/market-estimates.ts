@@ -121,6 +121,30 @@ export const marketEstimates: MarketEstimate[] = [
     methodology: "UK micro/small biotech companies (under 15 staff) actively hiring scientific talent, many resident at bioincubators.",
     samNotes: "Reachable via incubator/accelerator network and bundled-service partnerships: ~250-400 companies in year one.",
   },
+  {
+    id: "mkt-21",
+    opportunityId: "opp-21",
+    countryCode: "GB",
+    addressableBusinessCount: 45000,
+    methodology: "UK sole-trader and micro tradespeople businesses (plumbers, electricians, gardeners, cleaners, handypersons) without office/admin support, extrapolated nationally from typical market-town trade density.",
+    samNotes: "Year-one focus on Saffron Walden and surrounding villages/market towns as a reachable local beachhead before wider rollout: ~150-300 tradespeople.",
+  },
+  {
+    id: "mkt-22",
+    opportunityId: "opp-22",
+    countryCode: "GB",
+    addressableBusinessCount: 28000,
+    methodology: "UK independent single/small-team activity providers (sports coaching, dance, holiday clubs, tutoring groups) too small for mainstream booking-platform pricing to make sense, extrapolated nationally.",
+    samNotes: "Year-one focus on Saffron Walden and nearby towns via parent networks and school-adjacent community groups: ~80-150 providers.",
+  },
+  {
+    id: "mkt-23",
+    opportunityId: "opp-23",
+    countryCode: "GB",
+    addressableBusinessCount: 60000,
+    methodology: "UK volunteer-run village/community halls, sports clubs, scout groups and similar societies with recurring bookings and membership dues, extrapolated nationally.",
+    samNotes: "Weak willingness-to-pay caps realistic reach regardless of market size: ~100-200 organisations reachable in year one around Saffron Walden via community and parish networks.",
+  },
 ];
 
 export const marketEstimateByOpportunity = Object.fromEntries(

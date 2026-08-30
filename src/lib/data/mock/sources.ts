@@ -50,6 +50,13 @@ export const sources: Source[] = [
   { id: "src-forum-biofounders", type: "industry_forum", name: "BioFounders Network Forum", url: "https://biofoundersnetwork.example/forum", credibilityScore: 70 },
   { id: "src-trade-biotech", type: "trade_publication", name: "BioIndustry Bulletin", url: "https://bioindustrybulletin.example", credibilityScore: 85 },
   { id: "src-survey-bioindustry", type: "survey_report", name: "UK Bioscience Sector Survey", url: "https://ukbioscience.example/survey", credibilityScore: 88 },
+
+  { id: "src-social-swfamilies", type: "social_media", name: "Saffron Walden Families Facebook Group", url: "https://facebook.com/groups/swfamilies.example", credibilityScore: 50 },
+  { id: "src-forum-localtrades", type: "industry_forum", name: "Local Trades Network Forum", url: "https://localtradesnetwork.example/forum", credibilityScore: 65 },
+  { id: "src-forum-activityproviders", type: "industry_forum", name: "Children's Activity Providers Network", url: "https://activityprovidersnetwork.example/forum", credibilityScore: 66 },
+  { id: "src-forum-communitygroups", type: "industry_forum", name: "Village Halls & Community Groups Network", url: "https://villagehallsnetwork.example/forum", credibilityScore: 64 },
+  { id: "src-trade-markettowns", type: "trade_publication", name: "Market Towns Business Review", url: "https://markettownsbusiness.example", credibilityScore: 78 },
+  { id: "src-survey-localservices", type: "survey_report", name: "UK Local Services Sector Survey", url: "https://uklocalservices.example/survey", credibilityScore: 84 },
 ];
 
 export const sourceById = Object.fromEntries(sources.map((s) => [s.id, s]));

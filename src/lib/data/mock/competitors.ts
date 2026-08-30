@@ -61,6 +61,18 @@ export const competitors: Competitor[] = [
   // opp-20
   { id: "comp-20-1", opportunityId: "opp-20", name: "General HR/onboarding platform", type: "incumbent_software", strengths: "Handles standard office-based onboarding well.", weaknesses: "No concept of sponsor-licence reporting duties or lab-specific safety onboarding (COSHH, biosafety); built for office hiring, not scientific hiring.", pricingNotes: "£4-8/employee/month, wrong shape for the compliance-heavy parts." },
   { id: "comp-20-2", opportunityId: "opp-20", name: "Spreadsheet + founder memory", type: "manual_process", strengths: "No cost, no new tool to learn.", weaknesses: "Real risk of missed sponsor-duty deadlines and delayed lab access for new hires; no dedicated HR function to catch errors.", pricingNotes: "£0 direct cost, high compliance and onboarding-delay risk." },
+
+  // opp-21
+  { id: "comp-21-1", opportunityId: "opp-21", name: "Generic call-answering service", type: "point_solution", strengths: "Ensures calls are picked up, cheap entry price.", weaknesses: "Just takes a message — doesn't quote, chase or book the job, so the tradesperson still has to do the actual conversion work themselves.", pricingNotes: "~£30-60/month, low value beyond call pickup." },
+  { id: "comp-21-2", opportunityId: "opp-21", name: "Personal mobile phone + voicemail", type: "manual_process", strengths: "Free, already how most sole traders operate.", weaknesses: "Missed calls while on a job go to voicemail and are frequently never followed up before the customer books elsewhere.", pricingNotes: "£0 direct cost, high lost-lead cost." },
+
+  // opp-22
+  { id: "comp-22-1", opportunityId: "opp-22", name: "Mainstream class-booking platform (generic)", type: "point_solution", strengths: "Full-featured booking, payments and waitlists.", weaknesses: "Percentage-based fees and per-class pricing make little sense for a single instructor running a handful of small classes.", pricingNotes: "~5-8% of booking value or £15-40/month, poor fit at small scale." },
+  { id: "comp-22-2", opportunityId: "opp-22", name: "Paper sign-up sheet + WhatsApp + bank transfer", type: "manual_process", strengths: "Free, no new tool, familiar to instructor and parents alike.", weaknesses: "No reliable single record of who's booked, waitlisted or paid; double-bookings and payment confusion are routine.", pricingNotes: "£0 direct cost, high admin time and parent-trust risk." },
+
+  // opp-23
+  { id: "comp-23-1", opportunityId: "opp-23", name: "Generic venue-booking software", type: "point_solution", strengths: "Handles booking calendars well.", weaknesses: "Not built for membership-fee tracking or volunteer handover between treasurers/secretaries each year; priced for commercial venues, not volunteer budgets.", pricingNotes: "~£20-50/month, mismatched to a typical hall's near-zero budget." },
+  { id: "comp-23-2", opportunityId: "opp-23", name: "Paper diary + personal notebook", type: "manual_process", strengths: "Free, zero technical barrier for volunteers.", weaknesses: "No shared visibility, breaks down entirely when the volunteer holding the notebook changes each year.", pricingNotes: "£0 direct cost, high double-booking and lost-subs risk." },
 ];
 
 export const competitorsByOpportunity: Record<string, Competitor[]> = competitors.reduce(

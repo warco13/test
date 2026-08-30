@@ -45,6 +45,10 @@ export function OpportunityHeader({ opportunity: o }: { opportunity: Opportunity
                 <Badge variant="accent">{o.highestConviction} / 100</Badge>
               </div>
               <div className="col-span-2 flex items-center justify-between text-[11px]">
+                <span className="text-muted-foreground">Agent launch potential</span>
+                <span className="font-mono-tab text-foreground">{o.autonomyPotential.score} / 100</span>
+              </div>
+              <div className="col-span-2 flex items-center justify-between text-[11px]">
                 <span className="text-muted-foreground">Revenue ceiling</span>
                 <span className="font-mono-tab text-foreground">{formatGBP(o.revenueCeiling, true)} TAM</span>
               </div>
@@ -84,6 +88,9 @@ export function OpportunityHeader({ opportunity: o }: { opportunity: Opportunity
           </FieldBlock>
           <FieldBlock label={`Why AI, why now`}>{o.aiWhyNow}</FieldBlock>
           <FieldBlock label={`Personal fit — ${o.personalFit.score}/100`}>{o.personalFit.reason}</FieldBlock>
+          <FieldBlock label={`Agent launch potential — ${o.autonomyPotential.score}/100`}>
+            {o.autonomyPotential.reason}
+          </FieldBlock>
         </dl>
       </div>
     </div>

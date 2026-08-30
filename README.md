@@ -27,12 +27,13 @@ from static mock data in `src/lib/data/mock/`.
 
 ## What's here
 
-- **`/discover`** — the main dashboard: 15 realistic (fictional) UK B2B SME
-  problems as opportunity cards, with filtering and sorting. 10 are
-  general UK SME problems (construction, wholesale, accounting, logistics,
-  property, laboratories, manufacturing, professional services); 5 are
-  life-sciences/biotech operations problems, since this build is tuned for
-  an operator with a biotech ecosystem/BD background.
+- **`/discover`** — the main dashboard: 18 realistic (fictional) UK B2B/local
+  problems as opportunity cards, with filtering and sorting. 10 are general
+  UK SME problems (construction, wholesale, accounting, logistics, property,
+  laboratories, manufacturing, professional services); 5 are life-sciences/
+  biotech operations problems and 3 are hyperlocal Saffron Walden services,
+  since this build is tuned for an operator with a biotech ecosystem/BD
+  background who lives there.
 - **`/opportunities/[id]`** — a detail page per opportunity: a structured
   header (problem, buyer, cost, pricing, risks, AI why-now, personal fit, ...)
   plus six tabs — Thesis, Evidence, Customer, Competition, Economics, MVP.
@@ -50,6 +51,16 @@ from static mock data in `src/lib/data/mock/`.
   sortable dimensions (illustrative TAM vs. willingness-to-pay + ease of
   build/distribution) so "biggest eventual market" and "fastest realistic
   first customer" can be compared instead of collapsed into one score.
+- **Agent Launch Potential** — a score + reason, separate from Personal Fit,
+  for whether an AI agent could plausibly build, launch, market and sell an
+  opportunity end-to-end with no human sales step. Deliberately not
+  correlated with Personal Fit: compliance-critical/high-ACV/relationship-
+  sold opportunities score low here even when the operator's network is
+  strong, and low-touch/self-serve opportunities score high even with no
+  network at all — that split is what motivated the 3 Saffron Walden
+  opportunities (`opp-21`-`opp-23`), each a single-decision-maker, low-price
+  product an agent could plausibly market via local content and community
+  groups without a human salesperson.
 - **VIEW / INVESTIGATE / SAVE / DISMISS** — INVESTIGATE and SAVE/DISMISS
   persist to `localStorage` in the shape of the future `saved_opportunities`
   table (see `src/lib/store/opportunity-status.ts`); INVESTIGATE deep-links

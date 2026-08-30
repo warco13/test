@@ -719,6 +719,142 @@ export const evidence: RawEvidence[] = [
     severity: "medium",
     quality: "anecdotal",
   },
+
+  // --- opp-21: Local & Community Services — tradesperson lead-response & quote-chasing agent ---
+  {
+    id: "ev-21-1",
+    sourceId: "src-forum-localtrades",
+    countryCode: "GB",
+    title: "Missed three enquiries this week because I was up a ladder",
+    excerpt:
+      "Two of them went with someone else because I didn't call back same day. I'm one person — I can't be on the phone and doing the job at the same time, but every missed call is money walking to a competitor.",
+    url: "https://localtradesnetwork.example/forum/t/missed-enquiries-up-a-ladder",
+    publishedAt: "2026-05-19",
+    authorRole: "Sole-trader electrician, market town",
+    severity: "high",
+    quality: "corroborated",
+  },
+  {
+    id: "ev-21-2",
+    sourceId: "src-trade-markettowns",
+    countryCode: "GB",
+    title: "Response speed now decides who wins the job, tradespeople say",
+    excerpt:
+      "Homeowners in market towns increasingly message multiple local tradespeople at once via Facebook and WhatsApp and simply book whoever replies first — sole traders without office support are structurally disadvantaged.",
+    url: "https://markettownsbusiness.example/response-speed-wins-the-job",
+    publishedAt: "2026-03-08",
+    authorRole: "Editorial",
+    severity: "medium",
+    quality: "quantified",
+  },
+  {
+    id: "ev-21-3",
+    sourceId: "src-review-vendorratings",
+    countryCode: "GB",
+    title: "Review: generic call-answering service for tradespeople",
+    excerpt:
+      "It answers the phone but just takes a message — I still have to call every single lead back myself to actually quote and chase them. Doesn't solve the part that actually loses me jobs.",
+    url: "https://vendorratings.example/reviews/call-answering-tradespeople",
+    publishedAt: "2026-04-25",
+    authorRole: "Sole-trader plumber, market town",
+    severity: "medium",
+    quality: "corroborated",
+  },
+  {
+    id: "ev-21-4",
+    sourceId: "src-survey-fsb",
+    countryCode: "GB",
+    title: "Small Business Confidence Survey — response time and lost work",
+    excerpt:
+      "Sole-trader and micro tradespeople businesses report losing an estimated 20-30% of inbound enquiries to slow response time, with same-day quoting cited as the single biggest lever on conversion.",
+    url: "https://smallbusinesssurvey.example/report/response-time-lost-work",
+    publishedAt: "2026-01-22",
+    authorRole: "N/A — survey report",
+    severity: "high",
+    quality: "quantified",
+  },
+
+  // --- opp-22: Local & Community Services — activity & holiday club booking/waitlist coordinator ---
+  {
+    id: "ev-22-1",
+    sourceId: "src-social-swfamilies",
+    countryCode: "GB",
+    title: "Anyone else's holiday club sign-up a total mess this year?",
+    excerpt:
+      "Paper form, then a follow-up email, then a WhatsApp asking if we're still coming because they lost track. Paid twice by accident because there was no record of my first payment. Lovely coaches, terrible admin.",
+    url: "https://facebook.com/groups/swfamilies.example/posts/holiday-club-signup-mess",
+    publishedAt: "2026-06-02",
+    authorRole: "Parent, local holiday club customer",
+    severity: "medium",
+    quality: "anecdotal",
+  },
+  {
+    id: "ev-22-2",
+    sourceId: "src-forum-activityproviders",
+    countryCode: "GB",
+    title: "Running 6 classes a week off a paper register and a WhatsApp waitlist",
+    excerpt:
+      "I'm one instructor. Bookings come via text, Facebook message and a paper sign-up sheet at the venue. I've double-booked spaces twice this term and I genuinely don't always know who's paid.",
+    url: "https://activityprovidersnetwork.example/forum/t/paper-register-whatsapp-waitlist",
+    publishedAt: "2026-04-14",
+    authorRole: "Independent activity instructor",
+    severity: "medium",
+    quality: "corroborated",
+  },
+  {
+    id: "ev-22-3",
+    sourceId: "src-trade-markettowns",
+    countryCode: "GB",
+    title: "Small activity providers priced out of mainstream booking platforms",
+    excerpt:
+      "Single-instructor and small local activity businesses report that mainstream booking platforms' percentage fees and per-class pricing make little sense at their scale, leaving many still on paper and WhatsApp.",
+    url: "https://markettownsbusiness.example/small-providers-priced-out-booking-platforms",
+    publishedAt: "2026-02-19",
+    authorRole: "Editorial",
+    severity: "medium",
+    quality: "corroborated",
+  },
+
+  // --- opp-23: Local & Community Services — community hall & club booking + membership ---
+  {
+    id: "ev-23-1",
+    sourceId: "src-forum-communitygroups",
+    countryCode: "GB",
+    title: "Double-booked the hall for the second time this year",
+    excerpt:
+      "We're all volunteers, bookings come in by phone, email and a paper diary in the hall itself. Two groups turned up for the same Tuesday slot last month and it was an awkward scramble to sort out.",
+    url: "https://villagehallsnetwork.example/forum/t/double-booked-hall-again",
+    publishedAt: "2026-05-11",
+    authorRole: "Volunteer hall booking secretary",
+    severity: "medium",
+    quality: "corroborated",
+  },
+  {
+    id: "ev-23-2",
+    sourceId: "src-survey-localservices",
+    countryCode: "GB",
+    title: "UK Local Services Sector Survey — community venue admin",
+    excerpt:
+      "72% of volunteer-run village and community halls report tracking bookings and membership payments manually, with chasing unpaid membership fees cited as the most time-consuming volunteer task.",
+    url: "https://uklocalservices.example/survey/community-venue-admin",
+    publishedAt: "2026-01-09",
+    authorRole: "N/A — survey report",
+    severity: "low",
+    quality: "quantified",
+  },
+  {
+    id: "ev-23-3",
+    sourceId: "src-social-swfamilies",
+    countryCode: "GB",
+    title: "Does our scout group actually track who's paid subs?",
+    excerpt:
+      "Genuinely asked at the AGM and nobody was sure. It's all in someone's personal notebook. We're not a big organisation but we handle real money and it's a bit stressful for whoever's treasurer that year.",
+    url: "https://facebook.com/groups/swfamilies.example/posts/scout-group-subs-tracking",
+    publishedAt: "2026-03-27",
+    authorRole: "Parent volunteer, local scout group",
+    severity: "low",
+    quality: "anecdotal",
+  },
 ];
 
 export const evidenceById = Object.fromEntries(evidence.map((e) => [e.id, e]));

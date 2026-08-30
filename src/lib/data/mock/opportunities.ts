@@ -63,6 +63,11 @@ export const opportunities: Opportunity[] = [
       reason:
         "No personal network or credibility in construction — you'd be starting cold with no distribution edge, purely a general-market opportunity.",
     },
+    autonomyPotential: {
+      score: 30,
+      reason:
+        "Compliance-critical, liability-adjacent purchase — construction buyers expect a call before trusting software touching HSE risk, which limits pure agent-run self-serve GTM.",
+    },
     score: {
       painSeverity: 13,
       frequency: 8,
@@ -141,6 +146,11 @@ export const opportunities: Opportunity[] = [
     personalFit: {
       score: 12,
       reason: "No wholesale/distribution network or domain credibility — a generic UK SME opportunity with no personal edge.",
+    },
+    autonomyPotential: {
+      score: 45,
+      reason:
+        "A clear, mechanical ROI pitch ('stop writing off £X/month') that could support content-led self-serve discovery, though finance teams are cautious about new tools touching the ledger, capping full autonomy.",
     },
     score: {
       painSeverity: 11,
@@ -222,6 +232,11 @@ export const opportunities: Opportunity[] = [
       score: 18,
       reason:
         "No direct network in accounting/bookkeeping, though your technical due-diligence background gives a transferable eye for evidence-based diligence workflows — not a real distribution advantage though.",
+    },
+    autonomyPotential: {
+      score: 60,
+      reason:
+        "Bookkeeping/accounting SaaS is a proven self-serve category — practices routinely discover and trial tools via content, communities and free tiers without ever speaking to a salesperson, making this one of the more agent-launchable opportunities in this set.",
     },
     score: {
       painSeverity: 12,
@@ -305,6 +320,11 @@ export const opportunities: Opportunity[] = [
       score: 10,
       reason: "No logistics/haulage network or domain credibility — the weakest personal fit in this set.",
     },
+    autonomyPotential: {
+      score: 25,
+      reason:
+        "Haulage is a relationship-driven, phone-first industry; driver and operator trust is typically won face-to-face or via broker networks, which resists a purely agent-run marketing and sales motion.",
+    },
     score: {
       painSeverity: 12,
       frequency: 10,
@@ -384,6 +404,11 @@ export const opportunities: Opportunity[] = [
       score: 28,
       reason:
         "No property-management network, but you're about to run a physical lab site yourself, which gives some working familiarity with facilities-adjacent admin — a mild, not strong, edge.",
+    },
+    autonomyPotential: {
+      score: 50,
+      reason:
+        "Small agents are price-sensitive and actively search online for cheaper alternatives to enterprise platforms, which supports content-led self-serve discovery, though onboarding still needs some hand-holding to connect bank feeds correctly.",
     },
     score: {
       painSeverity: 10,
@@ -468,6 +493,11 @@ export const opportunities: Opportunity[] = [
       reason:
         "You've overseen lab operations directly (BSL-2 lab conversion, R&D team management at Better Dairy) and understand compliance/audit pressure firsthand — genuine credibility, though UKAS-accredited commercial testing labs are a different buyer to your biotech R&D network.",
     },
+    autonomyPotential: {
+      score: 15,
+      reason:
+        "Accreditation-critical software touching audit trail integrity is about as high-touch as this dataset gets — labs need to trust the vendor deeply before adopting, which all but requires human relationship-building, not agent-run marketing.",
+    },
     score: {
       painSeverity: 13,
       frequency: 8,
@@ -546,6 +576,11 @@ export const opportunities: Opportunity[] = [
     personalFit: {
       score: 12,
       reason: "No manufacturing or shop-floor network or domain credibility.",
+    },
+    autonomyPotential: {
+      score: 25,
+      reason:
+        "Touches ERP integration and shop-floor process change, which manufacturers typically want a human to walk them through before committing — a poor fit for pure self-serve, agent-run sales.",
     },
     score: {
       painSeverity: 12,
@@ -626,6 +661,11 @@ export const opportunities: Opportunity[] = [
       score: 20,
       reason:
         "No professional-services network directly, though running an entrepreneurship budget and BD reporting gives light familiarity with time/billing-adjacent admin.",
+    },
+    autonomyPotential: {
+      score: 40,
+      reason:
+        "Finance teams at small firms do shop for practice-management add-ons online, supporting some self-serve discovery, but selling 'on top of' an existing system firms already pay for typically needs a demo call to land.",
     },
     score: {
       painSeverity: 10,
@@ -709,6 +749,11 @@ export const opportunities: Opportunity[] = [
       score: 10,
       reason: "No construction network or domain credibility.",
     },
+    autonomyPotential: {
+      score: 20,
+      reason:
+        "Highest ACV and highest build complexity in this set, sold into commercial/QS teams who need to trust the workflow with margin-critical decisions — a relationship sale, not a self-serve one.",
+    },
     score: {
       painSeverity: 13,
       frequency: 8,
@@ -787,6 +832,11 @@ export const opportunities: Opportunity[] = [
       score: 30,
       reason:
         "No property-management network, but this overlaps with the facilities/compliance mindset you'll need running a physical lab site — a mild operational edge, not a network one.",
+    },
+    autonomyPotential: {
+      score: 45,
+      reason:
+        "Liability-sensitive buyers want reassurance before switching, but managing agents actively search for cheaper compliance tools online, giving content-led self-serve discovery a real shot even if closing still benefits from a human touch.",
     },
     score: {
       painSeverity: 13,
@@ -871,6 +921,11 @@ export const opportunities: Opportunity[] = [
       score: 90,
       reason:
         "You are about to run exactly this kind of facility (BioLabs at Wellcome Genome Campus) and already lived this problem's downstream effects managing lab conversion and R&D operations at Better Dairy and 40+ resident companies at SBC — you'd be building the tool you actually need, with a built-in first customer and a direct line to a dozen more.",
+    },
+    autonomyPotential: {
+      score: 25,
+      reason:
+        "The buyer set is a few hundred facility operators worldwide, nearly all reachable only through warm relationships in a small, trust-based community — high personal fit, but a poor fit for agent-run cold marketing at any scale.",
     },
     score: {
       painSeverity: 11,
@@ -958,6 +1013,11 @@ export const opportunities: Opportunity[] = [
       reason:
         "You've directly supported 24 therapeutics startups through fundraising and grant readiness at SBC and secured ~£100k of external funding yourself — you understand exactly what founders struggle to produce for funders and grant bodies, and your investor/accelerator network is the distribution channel this product needs on day one.",
     },
+    autonomyPotential: {
+      score: 55,
+      reason:
+        "Founders are used to discovering and self-serve trialling SaaS via content and founder communities rather than needing a salesperson, so an agent could plausibly run acquisition here — though a compliance-adjacent product still benefits from some human trust-building before a founder connects real financial data.",
+    },
     score: {
       painSeverity: 12,
       frequency: 7,
@@ -1042,6 +1102,11 @@ export const opportunities: Opportunity[] = [
       score: 88,
       reason:
         "You built first-hand understanding of exactly this — managing R&D scaling, CRO relationships and capital constraints as founding Head of R&D at Better Dairy through its seed-to-Series-A journey — plus your Revena due-diligence work evaluating 16 biotechs gives a second, outside vantage point on how badly this is usually tracked.",
+    },
+    autonomyPotential: {
+      score: 30,
+      reason:
+        "Sits close to financial commitments at a stage when founders are cautious about new vendors touching spend data — the kind of trust-building sale that resists a fully agent-run motion even though you personally could sell it easily.",
     },
     score: {
       painSeverity: 12,
@@ -1128,6 +1193,11 @@ export const opportunities: Opportunity[] = [
       reason:
         "You conceive and run the reverse-pitch events and investor relationships this data eventually feeds into, and you've watched dozens of founders across SBC and accelerator cohorts struggle with exactly this — strong insight, though it's a founder-time pain rather than a hard cost, so worth validating willingness to pay before assuming it's as strong as the other biotech opportunities here.",
     },
+    autonomyPotential: {
+      score: 35,
+      reason:
+        "Investor and board communications are about as sensitive as founder data gets — most founders would want to trust a human (or at least a known brand) before letting a new tool touch this, limiting how far a cold agent-run motion could get.",
+    },
     score: {
       painSeverity: 9,
       frequency: 7,
@@ -1210,6 +1280,11 @@ export const opportunities: Opportunity[] = [
       reason:
         "You've directly managed hiring and onboarding for a scaling scientific team as founding Head of R&D at Better Dairy, and see this same gap constantly across SBC's 40+ resident companies — real operating experience, though it's the least differentiated and lowest-severity of the five biotech opportunities here.",
     },
+    autonomyPotential: {
+      score: 50,
+      reason:
+        "A simple checklist tool at a low price point could plausibly be self-serve, and immigration-compliance anxiety actually drives founders to search for help online — a reasonable, if not outstanding, agent-run GTM candidate.",
+    },
     score: {
       painSeverity: 8,
       frequency: 6,
@@ -1235,6 +1310,269 @@ export const opportunities: Opportunity[] = [
     marketEstimateId: "mkt-20",
     createdAt: "2026-06-30",
     updatedAt: "2026-08-26",
+  },
+  {
+    id: "opp-21",
+    countryCode: "GB",
+    title: "AI lead-response & quote-chasing agent for local tradespeople",
+    industry: "Local & Community Services",
+    customerSize: "Micro (1-9)",
+    customerType: "Sole trader / small tradesperson business owner",
+    shortWhy:
+      "Sole traders lose a fifth to a third of enquiries simply because they can't answer fast enough while on a job — a problem an AI phone/message agent can solve end-to-end without ever needing a human salesperson.",
+    problem:
+      "Sole-trader and micro tradespeople businesses (plumbers, electricians, gardeners, cleaners) lose jobs to competitors because they can't respond to calls, texts and Facebook messages while physically working, and have no time to chase quotes afterwards.",
+    whoExperiencesIt: "Sole traders and micro tradespeople businesses without office or admin support, in Saffron Walden and similar UK market towns.",
+    economicBuyer: "The tradesperson themselves — owner-operator who directly feels every lost job.",
+    whyPainful:
+      "Homeowners increasingly message several local tradespeople at once and book whoever replies first; every missed or slow-answered enquiry is a job that goes straight to a faster-responding competitor, with no way to know how much work is being lost.",
+    howOftenItHappens: "Continuous — every incoming enquiry, multiple times a day for an active sole trader.",
+    currentWorkaround: "Personal mobile phone and voicemail, checked between jobs; missed calls are followed up late or not at all.",
+    estimatedCurrentCostMin: 6000,
+    estimatedCurrentCostMax: 18000,
+    likelyPricingMin: 300,
+    likelyPricingMax: 1200,
+    solutionGap: "Fragmented point solutions",
+    mvpDifficulty: "Low",
+    productWedge:
+      "An AI phone/WhatsApp agent that answers, quotes indicatively, and chases every enquiry to a booked job automatically — not just message-taking, but the actual lead-to-booking conversion work — priced low enough for a sole trader to self-serve signup in minutes.",
+    ukMarketEstimate: "~45,000 addressable UK sole-trader tradespeople; Saffron Walden and nearby towns as a reachable ~150-300 beachhead before wider rollout.",
+    biggestRisks: [
+      "Extremely price-sensitive buyer segment — must be cheap enough (tens of pounds/month) to sustain a large-volume self-serve business model.",
+      "Tradespeople are notoriously slow technology adopters; even a 5-minute setup could lose people who just don't try new tools.",
+      "Quoting accurately without a human's trade knowledge is genuinely hard — bad quotes could damage trust faster than no tool at all.",
+    ],
+    thesis: [
+      "The single opportunity in this set best suited to a fully agent-run venture: an agent could plausibly build the product, market it via local content/SEO/community groups, and onboard customers self-serve with no human sales step.",
+      "Saffron Walden gives a legible, small, physically-reachable starting market to bootstrap trust and word of mouth before expanding to other market towns — you don't need a large network, just a town.",
+      "Price point must stay low, which caps revenue per customer but supports the exact kind of high-volume, low-touch model an autonomous agent is suited to operate.",
+      "Genuine execution risk in quoting accuracy — the MVP should focus on lead capture and chasing first, treating indicative quoting as a stretch goal.",
+    ],
+    customerNotes:
+      "Buyer and user are the same person — the tradesperson. No procurement process, no stakeholders to convince, which is exactly what supports a self-serve, agent-run sales motion.",
+    mvpScope: [
+      "AI phone/WhatsApp/Facebook message answering with instant acknowledgement",
+      "Automated follow-up and quote-chasing sequence per enquiry",
+      "Simple booking confirmation and calendar hold",
+      "Weekly summary of enquiries won/lost for the tradesperson",
+    ],
+    mvpTimeEstimateWeeks: "4-6 weeks",
+    mvpTechApproach:
+      "An LLM voice/text agent handling first response and follow-up sequencing; deliberately scoped to lead capture and chasing before attempting full indicative quoting, which needs more trade-specific knowledge to get right.",
+    mvpBuildRisks: [
+      "Voice/message quality and latency need to feel trustworthy enough that a homeowner doesn't hang up",
+      "Avoiding quotes so generic they undermine trust in the tradesperson's expertise",
+    ],
+    aiWhyNow:
+      "Answering a call convincingly, understanding what a customer needs, and running a natural follow-up conversation used to require a human — a receptionist a sole trader can't afford. Voice- and chat-capable LLM agents can now do this well enough to feel like a real person, and can run 24/7 without ever costing more than a few minutes of missed work — that's what makes an entire venture around this newly viable, not just a nice-to-have automation.",
+    personalFit: {
+      score: 55,
+      reason:
+        "You don't have a tradesperson network specifically, but you live in Saffron Walden — physical presence, local Facebook groups and word of mouth give a real, if modest, distribution edge over a founder with no local ties, especially for the first handful of pilot customers.",
+    },
+    autonomyPotential: {
+      score: 85,
+      reason:
+        "Low price point, single-decision-maker buyer, no procurement process, and a product that's itself an AI agent — genuinely one of the strongest fits in this set for an agent to build, market via local SEO/community content, and sell with no human sales step.",
+    },
+    score: {
+      painSeverity: 10,
+      frequency: 9,
+      existingEconomicCost: 9,
+      willingnessToPay: 6,
+      evidenceStrength: 6,
+      solutionGap: 7,
+      marketSize: 8,
+      buildability: 8,
+      distributionAccessibility: 4,
+      whyNowGrowth: 5,
+    },
+    confidence: {
+      evidenceVolume: 40,
+      sourceDiversity: 40,
+      userDiversity: 35,
+      recency: 60,
+      specificity: 55,
+      quantifiedEconomicEvidence: 45,
+    },
+    evidenceIds: ["ev-21-1", "ev-21-2", "ev-21-3", "ev-21-4"],
+    competitorIds: ["comp-21-1", "comp-21-2"],
+    marketEstimateId: "mkt-21",
+    createdAt: "2026-08-28",
+    updatedAt: "2026-08-30",
+  },
+  {
+    id: "opp-22",
+    countryCode: "GB",
+    title: "Booking, waitlist & payment coordinator for independent activity providers",
+    industry: "Local & Community Services",
+    customerSize: "Micro (1-9)",
+    customerType: "Independent activity provider / instructor",
+    shortWhy:
+      "Single-instructor activity providers run bookings off paper and WhatsApp because mainstream platforms price them out, causing double-bookings and payment confusion parents notice immediately.",
+    problem:
+      "Independent single or small-team activity providers (sports coaching, dance, holiday clubs) take bookings via paper forms, text and Facebook messages because mainstream booking platforms' percentage fees don't make sense at their scale, leading to double-bookings, lost waitlists and payment confusion.",
+    whoExperiencesIt: "Independent activity instructors and small local providers running classes/clubs for children and families.",
+    economicBuyer: "The instructor/provider themselves, who owns both admin time and parent trust.",
+    whyPainful:
+      "Double-bookings and payment mix-ups directly damage trust with parents who are choosing between several local options; the admin burden falls entirely on one person who is also the one running the class.",
+    howOftenItHappens: "Every term's enrolment cycle, with ongoing weekly booking/attendance management and one-off holiday club surges.",
+    currentWorkaround: "Paper sign-up sheets, WhatsApp groups and manual bank transfers, tracked in the instructor's memory or a personal notebook.",
+    estimatedCurrentCostMin: 3000,
+    estimatedCurrentCostMax: 9000,
+    likelyPricingMin: 240,
+    likelyPricingMax: 900,
+    solutionGap: "Manual / spreadsheet workaround",
+    mvpDifficulty: "Low",
+    productWedge:
+      "A flat-fee (not percentage-of-revenue) booking, waitlist and payment tool priced for a single instructor running a handful of classes, not a multi-venue leisure chain.",
+    ukMarketEstimate: "~28,000 addressable UK independent activity providers; Saffron Walden and nearby towns as a reachable ~80-150 beachhead via parent networks.",
+    biggestRisks: [
+      "Extremely price-sensitive, low-ACV segment — needs high volume to matter, which depends on efficient low-cost customer acquisition.",
+      "Instructors are busy and non-technical; onboarding must be near-instant or they'll stick with paper.",
+      "Mainstream platforms could introduce a genuinely low-cost tier for micro providers, closing the gap.",
+    ],
+    thesis: [
+      "Like the tradesperson opportunity, this is well suited to an agent-run venture: single decision-maker, low price point, discoverable via parent Facebook groups and local search rather than relationship selling.",
+      "Saffron Walden's parent/family community groups are a natural, reachable seed audience without needing a professional network in this niche.",
+      "Weaker evidence base than the general UK SME opportunities — a smaller, less publicly-discussed niche — worth validating directly with a handful of local providers before assuming national scale.",
+      "Revenue per customer is low, so this only works as a volume business — a useful test case for whether an autonomous agent can actually acquire many small customers cheaply, not just one or two.",
+    ],
+    customerNotes:
+      "Buyer and user are the same person; parents are a secondary audience who experience the booking flow but don't pay directly — their satisfaction still matters for provider retention.",
+    mvpScope: [
+      "Simple class/session booking calendar with capacity limits",
+      "Automated waitlist management and promotion when a spot frees up",
+      "Payment collection and a single source of truth for who's paid",
+      "Parent-facing booking link requiring no account creation",
+    ],
+    mvpTimeEstimateWeeks: "4-6 weeks",
+    mvpTechApproach:
+      "Standard booking/calendar CRUD app with payment integration; the differentiation is pricing and simplicity, not novel technology, which keeps build risk low.",
+    mvpBuildRisks: ["Payment integration and refund handling need to be trustworthy from day one, since a mistake here directly costs a family money"],
+    aiWhyNow:
+      "The booking logic itself isn't new — what's new is that an agent can now run the entire go-to-market: writing and posting hyperlocal content, answering provider questions, and onboarding a new instructor conversationally, without a human ever making a sales call. That's what turns a simple booking tool into a venture an agent could plausibly run end-to-end.",
+    personalFit: {
+      score: 45,
+      reason:
+        "No professional network among activity providers, but living locally gives visibility into parent community groups and word of mouth — enough to seed a pilot, not enough to call it a strong edge.",
+    },
+    autonomyPotential: {
+      score: 75,
+      reason:
+        "Single-decision-maker buyer, low price point and a well-understood product shape make this a strong self-serve candidate, though slightly less automatable than the tradesperson opportunity since payment trust may need a touch more reassurance.",
+    },
+    score: {
+      painSeverity: 7,
+      frequency: 7,
+      existingEconomicCost: 6,
+      willingnessToPay: 5,
+      evidenceStrength: 5,
+      solutionGap: 5,
+      marketSize: 6,
+      buildability: 9,
+      distributionAccessibility: 4,
+      whyNowGrowth: 4,
+    },
+    confidence: {
+      evidenceVolume: 35,
+      sourceDiversity: 35,
+      userDiversity: 30,
+      recency: 55,
+      specificity: 45,
+      quantifiedEconomicEvidence: 30,
+    },
+    evidenceIds: ["ev-22-1", "ev-22-2", "ev-22-3"],
+    competitorIds: ["comp-22-1", "comp-22-2"],
+    marketEstimateId: "mkt-22",
+    createdAt: "2026-08-28",
+    updatedAt: "2026-08-30",
+  },
+  {
+    id: "opp-23",
+    countryCode: "GB",
+    title: "Booking & membership tracker for volunteer-run halls and community clubs",
+    industry: "Local & Community Services",
+    customerSize: "Micro (1-9)",
+    customerType: "Volunteer treasurer / booking secretary",
+    shortWhy:
+      "Volunteer-run halls and clubs track bookings and membership fees in paper diaries and personal notebooks, causing double-bookings and unclear finances every time the volunteer holding the notebook changes.",
+    problem:
+      "Village halls, sports clubs, scout groups and similar volunteer-run community organisations track venue bookings and membership dues manually, in paper diaries, personal notebooks and spreadsheets that don't survive the annual handover between volunteers.",
+    whoExperiencesIt: "Volunteer booking secretaries, treasurers and committee members at community halls and local clubs.",
+    economicBuyer: "The volunteer committee, effectively — no real budget holder, spending decisions made collectively with near-zero appetite for cost.",
+    whyPainful:
+      "Double-bookings create awkward, sometimes reputationally damaging clashes between community groups; unclear membership records mean nobody is confident subs are actually being collected, and it all resets to zero when the volunteer holding the information moves on.",
+    howOftenItHappens: "Continuous booking requests plus an annual cycle of membership renewals, with a recurring handover problem whenever a volunteer role changes hands.",
+    currentWorkaround: "A paper diary kept at the venue, plus a personal notebook or informal spreadsheet kept by whichever volunteer currently holds the treasurer or booking-secretary role.",
+    estimatedCurrentCostMin: 1500,
+    estimatedCurrentCostMax: 5000,
+    likelyPricingMin: 0,
+    likelyPricingMax: 400,
+    solutionGap: "No existing solution",
+    mvpDifficulty: "Low",
+    productWedge:
+      "A free-to-use booking and membership tracker for volunteer organisations, monetised through a small optional fee on online membership/hall-hire payments rather than a subscription nobody has budget to approve.",
+    ukMarketEstimate: "~60,000 addressable UK volunteer-run halls/clubs; ~100-200 reachable in year one around Saffron Walden via community and parish networks.",
+    biggestRisks: [
+      "Willingness to pay is genuinely weak — this may only work as a small transaction-fee add-on, not a real standalone revenue driver.",
+      "Volunteers rotate annually, so the product must be self-explanatory enough that each new treasurer can pick it up with no training.",
+      "Included as the honest, lower-conviction end of this set — real and evidenced, useful as a distribution/goodwill play more than a strong business on its own.",
+    ],
+    thesis: [
+      "The weakest opportunity in this set economically, included deliberately for balance — a useful calibration point against the tradesperson and activity-booking opportunities.",
+      "Still highly agent-launchable: free-tier self-serve signup, hyperlocal community-group marketing, and near-zero sales friction.",
+      "Could plausibly work as a low-cost goodwill/distribution play that builds local reputation and referrals into the more monetisable local opportunities in this set, rather than as a business in its own right.",
+    ],
+    customerNotes:
+      "Buyer is really a volunteer committee rather than an individual with budget authority — expect long, informal decision cycles even though the product itself needs no sales call.",
+    mvpScope: [
+      "Shared booking calendar for the venue with conflict prevention",
+      "Simple membership/subs tracking with payment status",
+      "One-click handover of admin access to a new volunteer",
+      "Optional online payment collection with a small transaction fee",
+    ],
+    mvpTimeEstimateWeeks: "3-5 weeks",
+    mvpTechApproach:
+      "Simple booking/membership CRUD app; the differentiation is pricing model (free plus transaction fee) and zero-training usability, not technical complexity.",
+    mvpBuildRisks: ["Monetisation depends entirely on payment volume flowing through the platform, which may be low and slow to build"],
+    aiWhyNow:
+      "None of this needs sophisticated AI to run day-to-day — the AI-native part is entirely on the go-to-market side: an agent can write and post in hundreds of local community groups, answer volunteer questions conversationally, and onboard a new hall with zero human involvement, which is the only way a near-free product like this could ever reach enough organisations to matter.",
+    personalFit: {
+      score: 40,
+      reason:
+        "No specific network among volunteer committees, but local residency and community visibility give a plausible route to the first few pilot organisations — modest, not strong.",
+    },
+    autonomyPotential: {
+      score: 65,
+      reason:
+        "Free-tier self-serve signup and community-group-driven discovery make this easy for an agent to launch and distribute widely, even though weak willingness-to-pay limits how much income it can actually generate on its own.",
+    },
+    score: {
+      painSeverity: 6,
+      frequency: 6,
+      existingEconomicCost: 4,
+      willingnessToPay: 3,
+      evidenceStrength: 4,
+      solutionGap: 8,
+      marketSize: 5,
+      buildability: 9,
+      distributionAccessibility: 4,
+      whyNowGrowth: 3,
+    },
+    confidence: {
+      evidenceVolume: 30,
+      sourceDiversity: 30,
+      userDiversity: 25,
+      recency: 55,
+      specificity: 40,
+      quantifiedEconomicEvidence: 30,
+    },
+    evidenceIds: ["ev-23-1", "ev-23-2", "ev-23-3"],
+    competitorIds: ["comp-23-1", "comp-23-2"],
+    marketEstimateId: "mkt-23",
+    createdAt: "2026-08-28",
+    updatedAt: "2026-08-30",
   },
 ];
 
