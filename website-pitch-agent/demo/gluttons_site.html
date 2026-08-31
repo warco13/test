@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gluttons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Work+Sans:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:#1c1712; --panel:#26201a; --panel-line:#4a3f31;
+    --chalk:#f4ecdd; --chalk-dim:#c9bba3;
+    --yolk:#f0b23e; --basil:#8bab72;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; background:var(--ink); color:var(--chalk);
+    font-family:'Work Sans', sans-serif;
+    background-image:
+      radial-gradient(ellipse at 15% -10%, rgba(240,178,62,.08), transparent 55%),
+      radial-gradient(ellipse at 90% 0%, rgba(139,171,114,.07), transparent 50%);
+  }
+  .note {
+    max-width:340px; margin:22px auto 0; background:var(--yolk); color:#2b1e05;
+    font-family:'Work Sans', sans-serif; font-weight:600; font-size:12.5px;
+    text-align:center; padding:10px 18px; border-radius:2px;
+    transform:rotate(-1.4deg); box-shadow:0 6px 14px rgba(0,0,0,.35);
+    text-transform:uppercase; letter-spacing:.04em;
+  }
+  header { max-width:720px; margin:0 auto; padding:56px 24px 32px; text-align:center; }
+  header h1 {
+    font-family:'Bricolage Grotesque', sans-serif; font-weight:800;
+    font-size:clamp(2.6rem, 7vw, 4rem); text-transform:uppercase;
+    letter-spacing:.01em; margin:0 0 14px; text-wrap:balance;
+  }
+  header .strapline { font-size:1.15rem; color:var(--chalk-dim); margin:0; font-style:italic; }
+  .rank {
+    display:inline-block; margin-top:18px; font-size:.8rem; font-weight:600;
+    letter-spacing:.05em; text-transform:uppercase; color:var(--basil);
+    border-top:1px solid var(--panel-line); border-bottom:1px solid var(--panel-line);
+    padding:6px 0;
+  }
+  .specials {
+    max-width:820px; margin:8px auto 0; padding:20px 24px 8px;
+    display:flex; flex-wrap:wrap; justify-content:center; gap:6px 22px;
+    border-top:2px dashed var(--panel-line); border-bottom:2px dashed var(--panel-line);
+  }
+  .specials span {
+    font-family:'Caveat', cursive; font-size:1.45rem; color:var(--yolk);
+    display:inline-block; padding:4px 2px;
+  }
+  .specials span:nth-child(2n) { transform:rotate(-2deg); color:var(--chalk); }
+  .specials span:nth-child(3n) { transform:rotate(1.5deg); color:var(--basil); }
+  section.block { max-width:640px; margin:0 auto; padding:40px 24px; }
+  h2 {
+    font-family:'Bricolage Grotesque', sans-serif; font-weight:700; font-size:1.1rem;
+    text-transform:uppercase; letter-spacing:.07em; color:var(--basil); margin:0 0 14px;
+  }
+  .about { font-size:1.08rem; line-height:1.7; color:var(--chalk); }
+  .ticket {
+    max-width:640px; margin:0 auto 48px; background:var(--panel);
+    border:1px solid var(--panel-line); border-radius:10px; padding:6px 0;
+    display:grid; grid-template-columns:1fr 1fr;
+  }
+  .ticket div { padding:18px 24px; }
+  .ticket div + div { border-left:1px dashed var(--panel-line); }
+  .ticket strong {
+    display:block; font-size:.7rem; text-transform:uppercase; letter-spacing:.08em;
+    color:var(--chalk-dim); margin-bottom:6px; font-weight:600;
+  }
+  .ticket p { margin:0; font-size:.98rem; line-height:1.5; }
+  footer { text-align:center; padding:8px 24px 64px; }
+  .cta {
+    display:inline-block; background:var(--yolk); color:#2b1e05; font-weight:700;
+    font-family:'Work Sans', sans-serif; padding:15px 34px; border-radius:999px;
+    text-decoration:none; font-size:1.02rem; box-shadow:0 8px 20px rgba(240,178,62,.25);
+  }
+</style>
+</head>
+<body>
+<div class="note">Sample concept — a free mockup built from Gluttons's public listing, not an official site</div>
+<header>
+  <h1>Gluttons</h1>
+  <p class="strapline">Café — breakfast &amp; brunch in Saffron Walden, Essex</p>
+  <div class="rank">#5 of 103 restaurants in Saffron Walden on Tripadvisor</div>
+</header>
+<div class="specials"><span>Hidden gem just off the main road</span>
+<span>Very friendly, excellent staff</span>
+<span>Good quality, fresh ingredients at reasonable prices</span>
+<span>Excellent veggie breakfast and afternoon tea</span>
+<span>Lovely coffee and huge sandwiches on sourdough</span></div>
+<section class="block">
+  <h2>About</h2>
+  <p class="about">Gluttons is a local favourite in Saffron Walden, Essex. Regulars often mention: Hidden gem just off the main road.</p>
+</section>
+<div class="ticket">
+  <div><strong>Address</strong><p>13A King Street, Saffron Walden, Essex, CB10 1HE</p></div>
+  <div><strong>Hours</strong><p>Mon-Fri 8:00-16:00, Sat 8:00-16:30, Sun Closed</p></div>
+</div>
+<footer>
+  <a class="cta" href="tel:+441799522220">Call Gluttons — +44 1799 522220</a>
+</footer>
+</body>
+</html>
