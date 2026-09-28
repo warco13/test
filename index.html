@@ -1,599 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Navigator</title>
-    <style>
-        .controls {
-            display: flex;
-            flex-direction: column;
-            max-width: 90%;
-            margin-bottom: 0; /* Reduce bottom margin */
-            padding-bottom: 0; /* Reduce bottom padding */
-        }
-        .control {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 5px; /* Space between controls */
-        }
-        .control label {
-            flex: 1;
-            max-width: 70%;
-            margin-right: 0px;
-        }
-        .control select {
-            margin-left: 0px;
-            align-items: left;
-            max-width: 25%;
-        }
-        .separator {
-            margin: 10px 0;
-            border-top: 1px solid #ccc;
-        }
-        .chart-container {
-            display: flex;
-            justify-content: center; /* Centering the chart */
-            margin-top: 20px; /* Adjusted margin */
-            padding-top: 20px; /* Adjusted padding */
-            height: 1000px; /* Set a fixed height for the container */
-            position: relative;
-        }
-        .centered-title {
-            text-align: center;
-        }
-        canvas {
-            max-width: 90%; /* Adjust to desired size */
-            align-items: center;
-            height: auto; /* Maintain aspect ratio */
-            margin-top: 30; /* Reduce top margin */
-            padding-top: 30; /* Reduce top padding */
-            position: absolute;
-        }
-        #submit {
-            display: block;
-            margin: 10px auto; /* Center the button horizontally */
-            width: 20%; /* Adjust the width as desired */
-            padding: 10px; /* Optional: Adjust the padding for better appearance */
-            text-align: center; /* Ensure the text is centered */
-            background-color: #4CAF50; /* Change the background color */
-            color: white; /* Change the text color */
-            border: none; /* Remove the border */
-            border-radius: 5px; /* Optional: Add rounded corners */
-            cursor: pointer; /* Change the cursor to a pointer on hover */
-        }
-        #submit:hover {
-            background-color: #45a049; /* Optional: Change background color on hover */
-        }
-        .crl-table {
-            width: 70%;
-            border-collapse: collapse;
-            margin: 0 auto 20px auto; /* Center the table */
-        }
-        .crl-table th, .crl-table td {
-            border: 1px solid #ddd;
-            padding: 8px;
-            text-align: left;
-        }
-        .crl-table th {
-            background-color: #f2f2f2;
-        }
-        .crl-table tr:hover {
-            background-color: #fff7de;
-        }
-        .selected-row {
-            background-color: #fede7e !important; /* Highlight color for selected row */
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Saffron Wonders creates opportunities for children and families in Saffron Walden through childcare, science, arts and theatre.">
+  <title>Saffron Wonders | Growing community. Inspiring young minds.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>The Navigator </h1>
-    <div class="controls">
+  <img class="botanical botanical-left" src="botanical-left.png" alt="" aria-hidden="true">
+  <img class="botanical botanical-right" src="botanical-right.png" alt="" aria-hidden="true">
 
-        <hr>
-        <hr>
-        <h3 class="centered-title">Your Commercialisation Readiness Level (CRL)</h3>
-        <table class="crl-table">
-            <thead>
-                <tr>
-                    <th>Select</th>
-                    <th>Description</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td><input type="radio" name="CRL" value="0" onchange="highlightRow(this)"></td>
-                    <td>CRL 0: You are doing research on fundamental science and technology building blocks that could have a future application</td>
-                </tr>
-                <tr>
-                    <td><input type="radio" name="CRL" value="1" onchange="highlightRow(this)"></td>
-                    <td>CRL 1: You have started the process of thinking about how your science and technology could lead to a future product or service</td>
-                </tr>
-                <tr>
-                    <td><input type="radio" name="CRL" value="2" onchange="highlightRow(this)"></td>
-                    <td>CRL 2: You have identified a specific opportunity space where you could create a new product or service</td>
-                </tr>
-                <tr>
-                    <td><input type="radio" name="CRL" value="3" onchange="highlightRow(this)"></td>
-                    <td>CRL 3: You have created a product or service concept for the identified opportunity space</td>
-                </tr>
-                <tr>
-                    <td><input type="radio" name="CRL" value="4" onchange="highlightRow(this)"></td>
-                    <td>CRL 4: You have successfully tested your completed prototype or demonstrator with proto-customers</td>
-                </tr>
-                <tr>
-                    <td><input type="radio" name="CRL" value="5" onchange="highlightRow(this)"></td>
-                    <td>CRL 5: You turned the prototype into a functioning product or service which reflects the feedback from proto-customers and it is generating initial revenues with charter customers</td>
-                </tr>
-                <tr>
-                    <td><input type="radio" name="CRL" value="6" onchange="highlightRow(this)"></td>
-                    <td>CRL 6: You have a product or service ready for deployment with charter customers with clarity on functionality, packaging, and pricing, and you are exploring different business models and channels to market</td>
-                </tr>
-                <tr>
-                    <td><input type="radio" name="CRL" value="7" onchange="highlightRow(this)"></td>
-                    <td>CRL 7: You have demonstrated acceptance of your product or service with charter customers and you have developed a sustainable business model with ideas for potential channels to market</td>
-                </tr>
-                <tr>
-                    <td><input type="radio" name="CRL" value="8" onchange="highlightRow(this)"></td>
-                    <td>CRL 8: You have figured out how you are going to move from charter customers to mainstream customers, and you have defined your channels to market to support your sustainable business model</td>
-                </tr>
-                <tr>
-                    <td><input type="radio" name="CRL" value="9" onchange="highlightRow(this)"></td>
-                    <td>CRL 9: You are ready for full scale deployment with mainstream customers with the functionality, packaging, pricing, business model and channels to market pinned down</td>
-                </tr>
-                <tr>
-                    <td><input type="radio" name="CRL" value="10" onchange="highlightRow(this)"></td>
-                    <td>CRL 10: You are in full scale deployment with mainstream customers based on a sustainable business model and clear distribution strategy</td>
-                </tr>
-            </tbody>
-        </table>
-        <hr>
-            
-        <h3>E1. Market Spaces</h3>
-        <div class="control">
-            <label for="question1">We are clear about the market that we are targeting for our product or service. This means that we can identify by name at least some of our potential customers, partners, suppliers, competitors and regulators</label>
-            <select id="question1">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question2">We understand how value creation activity is distributed among the various players within our target market space and have worked out our role and what value we create for customers and other players in the market space</label>
-            <select id="question2">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question3">We know how long it will take to establish a dominant position for our product or service in our chosen market space</label>
-            <select id="question3">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
+  <header class="nav wrap">
+    <a class="mini-brand" href="#top"><span>Saffron</span> <b>Wonders</b></a>
+    <a class="nav-link" href="#contact">Say hello ♡</a>
+  </header>
 
-        <h3>E2. Proposition Framing</h3>
-        <div class="control">
-            <label for="question4">We are aware of the drivers that influence our market space in the areas of market, customer behaviour, technology, regulation and competition</label>
-            <select id="question4">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question5">We are aware of the regulatory requirements that need to be satisfied to operate in our market space</label>
-            <select id="question5">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question6">We understand how to uniquely frame the value proposition offered by our product or service for our target market space (e.g. low cost, high performance, best technology, ease of use, less competition etc.)</label>
-            <select id="question6">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
+  <main id="top">
+    <section class="hero wrap">
+      <img class="brand-art" src="brand-header.png" alt="Saffron Wonders">
+      <p class="eyebrow">GROWING COMMUNITY. INSPIRING YOUNG MINDS.</p>
+      <h1>Creating more <em>wonder</em> for local children &amp; families.</h1>
+      <p class="intro">Saffron Wonders is a community project in Saffron Walden. We create opportunities for children and families through <strong>childcare, science, arts and theatre</strong> — and we want local families to help shape what comes next.</p>
+      <a class="button" href="#contact">Share an idea <span>→</span></a>
+      <div class="sprinkle">· ✦ · ♡ · ✦ ·</div>
+    </section>
 
-        <h3> E3. Customer Definition</h3>
-        <div class="control">
-            <label for="question7">We have clearly identified our target customer types (i.e. consumers, professional users, businesses, government organisations)</label>
-            <select id="question7">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question8">We know our customers' specific needs and we are confident that our product or service can address</label>
-            <select id="question8">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question9">We have accurately estimated the size of the addressable market in terms of the target customers (i.e. the segment where our product or service can be targeted at) for our chosen market space</label>
-            <select id="question9">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
+    <section class="creating wrap" aria-labelledby="creating-title">
+      <div class="section-heading"><span></span><h2 id="creating-title">WHAT WE'RE CREATING</h2><span></span></div>
+      <div class="cards">
+        <article class="card green">
+          <div class="wash">⌂♡</div>
+          <h3>Childcare &amp; Crèche</h3>
+          <p>A safe space where nature meets nurture.</p>
+        </article>
+        <article class="card blue">
+          <div class="wash">⚗︎</div>
+          <h3>Science Festivals</h3>
+          <p>Hands-on fun that sparks curiosity and a love of discovery.</p>
+        </article>
+        <article class="card plum">
+          <div class="wash">◡ ◡</div>
+          <h3>Arts &amp; Theatre</h3>
+          <p>Creative experiences that inspire confidence and imagination.</p>
+        </article>
+      </div>
+    </section>
 
-        <h3>E4. Distribution, Marketing and Sales</h3> 
-        <div class="control">
-            <label for="question10">We have identified our most important market entry challenges e.g. product management, pricing, marketing & sales, channels and post-sales support, and understand their associated costs</label>
-            <select id="question10">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question11">We know what our main channels to market are (direct, distributors, franchisees, agents etc.) and prioritised them in order of importance to help reach our target customers</label>
-            <select id="question11">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question12">We understand the primary sales process that helps sell our product or service to our target customers</label>
-            <select id="question12">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
+    <section class="community">
+      <div class="wrap community-inner">
+        <p class="kicker">FOR LOCAL FAMILIES, SHAPED BY LOCAL FAMILIES</p>
+        <h2>Your ideas <span>today.</span><br>Their wonders <span>tomorrow.</span></h2>
+        <p>We’re listening to families across Saffron Walden: what would make life here even better for children? It might be a new activity, a place to meet, more opportunities to explore science and creativity, or simply an easier way to discover what’s already happening.</p>
+        <p class="script">Let’s grow something wonderful, together.</p>
+      </div>
+    </section>
 
-        <h3> I1. Tech Development and Contingent Deployment </h3> 
-        <div class="control">
-            <label for="question13"> We understand which advantages of our innovative technology are most relevant to delivering our solution for the target application </label>
-            <select id="question13">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question14"> We understand how the building blocks that make up our solution, from technologies to platforms, products and services fit together - including those developed by other players </label>
-            <select id="question14">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question15"> We have a clear deployment strategy when implementing our solution (including the role of partners, suppliers and other service providers) </label>
-            <select id="question15">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
+    <section class="contact wrap" id="contact">
+      <div class="contact-copy">
+        <p class="kicker">COME AND SAY HELLO ♡</p>
+        <h2>We want to hear from you.</h2>
+        <p>Have an idea, want to get involved, or simply want to know more? Send us a note.</p>
+        <a class="email" href="mailto:hello@saffronwonders.co.uk">hello@saffronwonders.co.uk</a>
+      </div>
+      <form class="contact-form" action="https://formsubmit.co/hello@saffronwonders.co.uk" method="POST">
+        <input type="hidden" name="_subject" value="New message from Saffron Wonders website">
+        <input type="hidden" name="_captcha" value="false">
+        <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+        <label>Your email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Your message<textarea name="message" rows="5" required placeholder="Tell us your idea..."></textarea></label>
+        <button type="submit">Send message <span>♡</span></button>
+      </form>
+    </section>
+  </main>
 
-        <h3> I2. IP Management </h3> 
-        <div class="control">
-            <label for="question16"> We are aware of all forms of IP (e.g. patents, trademarks / copyrights and knowhow) and how to protect them appropriately in the markets in which we operate </label>
-            <select id="question16">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question17"> We have a clear, comprehensive and validated IP strategy that provides us with freedom to operate </label>
-            <select id="question17">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question18"> We have strong and defensible IP that underpins our product or service </label>
-            <select id="question18">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-
-        <h3> I3. Product/Service Definition and Synthesis </h3> 
-        <div class="control">
-            <label for="question19"> We understand whether our product or service concept is driven by customer pull, technology push or some mix of push vs pull </label>
-            <select id="question19">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question20"> We understand the impact of all the components which make up our product or service </label>
-            <select id="question20">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question21"> We have a strong product management focus; understanding all the key components that make up our final product or service, and how they relate to each other </label>
-            <select id="question21">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-
-        <h3> I4. Manufacturing & Deployment </h3> 
-        <div class="control">
-            <label for="question22"> We understand our overall manufacturing and deployment needs including regulations and supply chain considerations </label>
-            <select id="question22">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question23"> The delivery of our product or service can be achieved using existing manufacturing and operational processes and within existing regulations </label>
-            <select id="question23">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question24"> We have proven our manufacturing and deployment approach at commercial volumes and have worked out the associated economics </label>
-            <select id="question24">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-
-        <h3> I5. Human Capital </h3> 
-        <div class="control">
-            <label for="question25"> We have effective access to all the core competences required to deliver our growth plans through our team including partners and suppliers </label>
-            <select id="question25">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question26"> All team members’ roles are inspiring and  mapped against key operational and delivery processes </label>
-            <select id="question26">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question27"> Our leadership style and culture are open, inclusive, energising and support the delivery of our growth plans </label>
-            <select id="question27">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-
-        <h3> I6. Financial Capital </h3> 
-        <div class="control">
-            <label for="question28"> We understand the various sources of funding (e.g., own resources, grants, debt, investors and customers) available for our business and we know how to access them </label>
-            <select id="question28">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question29"> We have a clear and appropriate funding strategy in place to support our growth plans </label>
-            <select id="question29">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question30"> We understand the risk / return profile of our business and how that relates to team and investor expectations </label>
-            <select id="question30">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-
-        <h3> C1. Strategic Positioning </h3> 
-        <div class="control">
-            <label for="question31"> We understand the overall commercial environment that we operate in, including the key (geo)political, environmental, regulatory, cultural factors and the pace of evolution of this environment </label>
-            <select id="question31">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question32"> We understand the disruptive forces in our market space, including new technologies, business models and entrants </label>
-            <select id="question32">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question33"> We have a well-considered strategic position for our product or service in our market space(s) including clear priorities that drive our execution effort </label>
-            <select id="question33">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-
-        <h3> C2. Business Models </h3> 
-        <div class="control">
-            <label for="question34"> We are aware of business models relevant to our product or service, and their underlying logic of value creation activities </label>
-            <select id="question34">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question35"> Our business model has been validated with customers and we fully understand the drivers for revenues, costs and profit margins </label>
-            <select id="question35">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <div class="separator"></div>
-        <div class="control">
-            <label for="question36"> We are tracking and improving our execution performance using relevant metrics derived from our business and revenue models </label>
-            <select id="question36">
-                <option value="0">Strongly Disagree</option>
-                <option value="25">Disagree</option>
-                <option value="50">Neutral</option>
-                <option value="75">Agree</option>
-                <option value="100">Strongly Agree</option>
-            </select>
-        </div>
-        <hr>
-        <hr>
-        <hr>
-        
-        <button id="submit">Submit</button>
-    </div>
-        </div>
-    <div class="chart-container">
-        <canvas id="radarChart" width="300" height="300"></canvas>
-    </div>
-
-
-    <!-- Include Chart.js library with cache busting -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <!-- Add cache-busting version parameter to JavaScript -->
-    <script src="script.js?v=1.0"></script>
-    <script>
-        function highlightRow(radio) {
-            // Remove the highlight from all rows
-            const rows = document.querySelectorAll('.crl-table tbody tr');
-            rows.forEach(row => row.classList.remove('selected-row'));
-
-            // Highlight the selected row
-            const selectedRow = radio.parentNode.parentNode;
-            selectedRow.classList.add('selected-row');
-        }
-    </script>
+  <footer>
+    <div class="wrap"><p>♡ &nbsp; COMMUNITY &nbsp; | &nbsp; CREATIVITY &nbsp; | &nbsp; CONNECTION &nbsp; ♡</p><small>Together, we can grow something wonderful.</small></div>
+  </footer>
 </body>
 </html>
